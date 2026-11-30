@@ -57,6 +57,3 @@ Raw sequencing reads, genome assemblies, private cluster manifests and internal 
 
 Please cite the accompanying manuscript once its final citation details are available. A software/data license has not yet been assigned; reuse and redistribution terms remain to be confirmed by the authors.
 
-## 7. Release status
-
-The current package contains 13 prepared panels (Figure 2F–I, Figure 4A–G and Supplementary Figure S6A–B), plus four in-progress Figure 3 panels and seven in-progress Figure 5 panels. Figure 3 A–D were matched by their content to current manuscript Figure 3; old Figure 2 labels remain only in source filenames. Figure 5A and 5G have tested rerenders; 5B and 5D–F remain source candidates, while 5C lacks its exact current plotting inputs/code. Figure 5F also needs a taxonomy-label check for one representative cargo element. These panels are not marked as release-ready. The root-level `STAGING_STATUS.tsv` summarizes the included panels and outstanding checks.
