@@ -1,0 +1,10 @@
+display_order	study_contig	length_bp	dominant_anchor	anchor_index	anchor_midpoint	aligned_bp	forward_bp	reverse_bp	display_reverse	n_anchor_contigs	input_order	sample_id
+1	scaffold_9_pilon	4063537	scaffold_9_pilon	1	NA	NA	NA	NA	FALSE	1	1	16R08468_Le
+2	contig_6_pilon	5041625	contig_6_pilon	2	NA	NA	NA	NA	FALSE	1	2	16R08468_Le
+3	contig_5_pilon	2073698	contig_5_pilon	3	NA	NA	NA	NA	FALSE	1	3	16R08468_Le
+4	contig_4_pilon	4140608	contig_4_pilon	4	NA	NA	NA	NA	FALSE	1	4	16R08468_Le
+5	contig_3_pilon	4351908	contig_3_pilon	5	NA	NA	NA	NA	FALSE	1	5	16R08468_Le
+6	contig_2_pilon	1922726	contig_2_pilon	6	NA	NA	NA	NA	FALSE	1	6	16R08468_Le
+7	contig_1_pilon	4343798	contig_1_pilon	7	NA	NA	NA	NA	FALSE	1	7	16R08468_Le
+8	contig_12_pilon	32304	contig_12_pilon	8	NA	NA	NA	NA	FALSE	1	8	16R08468_Le
+9	contig_10_pilon	4797519	contig_10_pilon	9	NA	NA	NA	NA	FALSE	1	9	16R08468_Le

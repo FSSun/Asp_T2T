@@ -1,0 +1,25 @@
+panel_id	status	staged_content	note
+2F	staged_candidate	input tables; R script; PDF/SVG/PNG outputs	Removed source manifest containing absolute cluster paths; runner uses bundled summary tables
+2G	staged_candidate	input tables; R script; PDF/SVG/PNG outputs	Removed source manifest containing absolute cluster paths; runner uses bundled summary tables
+2H	staged_candidate	input tables; R script; PDF/SVG/PNG outputs	Removed source manifest containing absolute cluster paths; runner uses bundled summary tables
+2I	staged_candidate	input tables; R script; PDF/SVG/PNG outputs	Removed source manifest containing absolute cluster paths; runner uses bundled summary tables
+4A	staged_candidate	input tables; R script; PDF/PNG outputs	137-genome cohort; review public release of derived input tables
+4B	staged_candidate	input tables; R script; PDF/PNG outputs	Reconstructed from saved audited metrics; not claimed bit-for-bit original rendering
+4C	staged_candidate	input tables; R script; PDF/PNG outputs	Reconstructed from saved audited metrics; not claimed bit-for-bit original rendering
+4D	staged_candidate	input tables; R script; PDF/PNG outputs	137-genome Sankey panel
+4E	staged_candidate	input tables; R script; PDF/PNG outputs	137-genome Sankey panel
+4F	staged_candidate	input tables; R script; PDF/PNG outputs	137-genome Sankey panel
+4G	staged_candidate	input tables; R script; PDF/PNG outputs	137-genome Sankey panel
+S6A	staged_candidate	input tables; R script; PDF/PNG outputs	66 runs/65 BioSamples; reconcile incomplete-run list before release
+S6B	staged_candidate	input tables; R script; PDF/PNG outputs	66 runs/65 BioSamples; reconcile incomplete-run list before release
+3A	in_progress	12-species manifest; assembly metric table; NCBI GFF-derived gene-count table; panel R script; archived and rerendered PDF/PNG	Two references lack mapped NCBI GFF gene counts in the archived analysis; values remain missing
+3B	in_progress	12-pair manifest; derived synteny/contig tables; R renderer; 12 individual PDF/SVG/PNG circles; archived 4x3 PDF/SVG; composition script	Archived manuscript panel is retained; reconstructed SVG is staged; PDF conversion requires CairoSVG
+3C	in_progress	12-species manifest; species-level gene/copy-gain summary; panel R script; archived and rerendered PDF/PNG	Content-matched to the current Figure 3C; source files retain historical Figure 2 labels
+3D	in_progress	12-species manifest; gene-gain and copy-gain functional summaries; panel R script; archived and rerendered PDF/PNG	Content-matched to the current Figure 3D; source files retain historical Figure 2 labels
+5A	in_progress	26-isolate copy-number matrix; corrected sample metadata; portable R script; current composite crop; tested rerender	Legacy matrix/script match overall panel; current renderer omits the legacy Unknown annotation row
+5B	in_progress	Current composite crop; legacy tree/family inputs; historical standalone PDF; candidate R script	Exact renderer for the final compact 26-isolate panel not recovered; candidate output is not asserted to match
+5C	in_progress	Current composite crop; original Figure3C handover script archived; five legacy inputs; path-adapted legacy candidate	Handover script is older genomic-ratio analysis, not current four-group density comparison; exact current data summary/script remain missing
+5D	in_progress	Current composite crop; selected cargo elements; insertion BED; GFF subset; panel-specific candidate R script	Syntax checked; not rerun because genoPlotR is unavailable; source correspondence remains candidate
+5E	in_progress	Current composite crop; selected cargo elements; insertion BED; GFF subset; panel-specific candidate R script	Syntax checked; not rerun because genoPlotR is unavailable; source correspondence remains candidate
+5F	in_progress	Current composite crop; selected cargo elements; insertion BED; GFF subset; panel-specific candidate R script	Taxonomy check required: navis0002-hap0028 maps to isolate 19AA0847, later reassigned to A. welwitschiae
+5G	in_progress	37/48 °C measurement tables; portable source-derived R scripts; current composite crop; tested separate rerenders	37 °C source test warns on ties; current panel has no 37 °C p label; rerenders differ in composite layout

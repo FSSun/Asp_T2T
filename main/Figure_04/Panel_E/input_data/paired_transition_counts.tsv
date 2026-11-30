@@ -1,0 +1,197 @@
+target_species	from	to	reads
+Aspergillus aculeatinus	Unresolved within Aspergillus	Unresolved within Aspergillus	9508
+Aspergillus aculeatinus	Unresolved within Aspergillus	Correct species	117
+Aspergillus aculeatinus	Unresolved within Aspergillus	Incorrect species	12
+Aspergillus aculeatinus	Correct species	Unresolved within Aspergillus	15
+Aspergillus aculeatinus	Correct species	Correct species	17298
+Aspergillus aculeatinus	Correct species	Incorrect species	2
+Aspergillus aculeatinus	Host-filtered	Host-filtered	3
+Aspergillus aculeatinus	Unclassified	Unresolved within Aspergillus	10
+Aspergillus aculeatinus	Unclassified	Correct species	107
+Aspergillus aculeatinus	Unclassified	Unclassified	2158
+Aspergillus aculeatinus	Unclassified	Incorrect species	18
+Aspergillus aculeatinus	Incorrect species	Unresolved within Aspergillus	75
+Aspergillus aculeatinus	Incorrect species	Correct species	103
+Aspergillus aculeatinus	Incorrect species	Incorrect species	574
+Aspergillus clavatus	Unresolved within Aspergillus	Unresolved within Aspergillus	72
+Aspergillus clavatus	Unresolved within Aspergillus	Correct species	3
+Aspergillus clavatus	Unresolved within Aspergillus	Incorrect species	1
+Aspergillus clavatus	Correct species	Unresolved within Aspergillus	6
+Aspergillus clavatus	Correct species	Correct species	28845
+Aspergillus clavatus	Host-filtered	Host-filtered	3
+Aspergillus clavatus	Unclassified	Correct species	190
+Aspergillus clavatus	Unclassified	Unclassified	849
+Aspergillus clavatus	Unclassified	Incorrect species	2
+Aspergillus clavatus	Incorrect species	Unresolved within Aspergillus	5
+Aspergillus clavatus	Incorrect species	Correct species	9
+Aspergillus clavatus	Incorrect species	Incorrect species	15
+Aspergillus creber	Unresolved within Aspergillus	Unresolved within Aspergillus	540
+Aspergillus creber	Unresolved within Aspergillus	Correct species	467
+Aspergillus creber	Unresolved within Aspergillus	Incorrect species	12
+Aspergillus creber	Host-filtered	Host-filtered	3
+Aspergillus creber	Unclassified	Unresolved within Aspergillus	42
+Aspergillus creber	Unclassified	Correct species	4259
+Aspergillus creber	Unclassified	Unclassified	3091
+Aspergillus creber	Unclassified	Incorrect species	117
+Aspergillus creber	Incorrect species	Unresolved within Aspergillus	7923
+Aspergillus creber	Incorrect species	Correct species	9913
+Aspergillus creber	Incorrect species	Incorrect species	3633
+Aspergillus felis	Unresolved within Aspergillus	Unresolved within Aspergillus	11561
+Aspergillus felis	Unresolved within Aspergillus	Correct species	3899
+Aspergillus felis	Unresolved within Aspergillus	Incorrect species	255
+Aspergillus felis	Host-filtered	Host-filtered	4
+Aspergillus felis	Unclassified	Unresolved within Aspergillus	76
+Aspergillus felis	Unclassified	Correct species	6420
+Aspergillus felis	Unclassified	Unclassified	27035
+Aspergillus felis	Unclassified	Incorrect species	276
+Aspergillus felis	Incorrect species	Unresolved within Aspergillus	7792
+Aspergillus felis	Incorrect species	Correct species	12961
+Aspergillus felis	Incorrect species	Incorrect species	19721
+Aspergillus flavus	Unresolved within Aspergillus	Unresolved within Aspergillus	407880
+Aspergillus flavus	Unresolved within Aspergillus	Correct species	20782
+Aspergillus flavus	Unresolved within Aspergillus	Incorrect species	36
+Aspergillus flavus	Correct species	Unresolved within Aspergillus	17
+Aspergillus flavus	Correct species	Correct species	84680
+Aspergillus flavus	Correct species	Incorrect species	3
+Aspergillus flavus	Host-filtered	Host-filtered	115
+Aspergillus flavus	Unclassified	Unresolved within Aspergillus	12
+Aspergillus flavus	Unclassified	Correct species	6348
+Aspergillus flavus	Unclassified	Unclassified	18141
+Aspergillus flavus	Unclassified	Incorrect species	71
+Aspergillus flavus	Incorrect species	Unresolved within Aspergillus	39351
+Aspergillus flavus	Incorrect species	Correct species	8982
+Aspergillus flavus	Incorrect species	Incorrect species	13582
+Aspergillus fumigatus	Unresolved within Aspergillus	Unresolved within Aspergillus	32048
+Aspergillus fumigatus	Unresolved within Aspergillus	Correct species	2365
+Aspergillus fumigatus	Unresolved within Aspergillus	Incorrect species	68
+Aspergillus fumigatus	Correct species	Unresolved within Aspergillus	613
+Aspergillus fumigatus	Correct species	Correct species	532451
+Aspergillus fumigatus	Correct species	Incorrect species	102
+Aspergillus fumigatus	Host-filtered	Host-filtered	179
+Aspergillus fumigatus	Unclassified	Unresolved within Aspergillus	39
+Aspergillus fumigatus	Unclassified	Correct species	15027
+Aspergillus fumigatus	Unclassified	Unclassified	8219
+Aspergillus fumigatus	Unclassified	Incorrect species	180
+Aspergillus fumigatus	Incorrect species	Unresolved within Aspergillus	945
+Aspergillus fumigatus	Incorrect species	Correct species	4784
+Aspergillus fumigatus	Incorrect species	Incorrect species	2980
+Aspergillus japonicus	Unresolved within Aspergillus	Unresolved within Aspergillus	7129
+Aspergillus japonicus	Unresolved within Aspergillus	Correct species	323
+Aspergillus japonicus	Unresolved within Aspergillus	Incorrect species	8
+Aspergillus japonicus	Correct species	Unresolved within Aspergillus	5
+Aspergillus japonicus	Correct species	Correct species	44199
+Aspergillus japonicus	Correct species	Incorrect species	1
+Aspergillus japonicus	Host-filtered	Host-filtered	7
+Aspergillus japonicus	Unclassified	Unresolved within Aspergillus	18
+Aspergillus japonicus	Unclassified	Correct species	1162
+Aspergillus japonicus	Unclassified	Unclassified	4624
+Aspergillus japonicus	Unclassified	Incorrect species	13
+Aspergillus japonicus	Incorrect species	Unresolved within Aspergillus	354
+Aspergillus japonicus	Incorrect species	Correct species	807
+Aspergillus japonicus	Incorrect species	Incorrect species	1350
+Aspergillus lentulus	Unresolved within Aspergillus	Unresolved within Aspergillus	34675
+Aspergillus lentulus	Unresolved within Aspergillus	Correct species	4212
+Aspergillus lentulus	Unresolved within Aspergillus	Incorrect species	160
+Aspergillus lentulus	Correct species	Unresolved within Aspergillus	860
+Aspergillus lentulus	Correct species	Correct species	251215
+Aspergillus lentulus	Correct species	Incorrect species	161
+Aspergillus lentulus	Host-filtered	Host-filtered	23
+Aspergillus lentulus	Unclassified	Unresolved within Aspergillus	45
+Aspergillus lentulus	Unclassified	Correct species	10278
+Aspergillus lentulus	Unclassified	Unclassified	13967
+Aspergillus lentulus	Unclassified	Incorrect species	558
+Aspergillus lentulus	Incorrect species	Unresolved within Aspergillus	1844
+Aspergillus lentulus	Incorrect species	Correct species	5983
+Aspergillus lentulus	Incorrect species	Incorrect species	6019
+Aspergillus montevidensis	Unresolved within Aspergillus	Unresolved within Aspergillus	184
+Aspergillus montevidensis	Unresolved within Aspergillus	Correct species	1358
+Aspergillus montevidensis	Unresolved within Aspergillus	Incorrect species	1
+Aspergillus montevidensis	Host-filtered	Host-filtered	4
+Aspergillus montevidensis	Unclassified	Unresolved within Aspergillus	3
+Aspergillus montevidensis	Unclassified	Correct species	17763
+Aspergillus montevidensis	Unclassified	Unclassified	830
+Aspergillus montevidensis	Unclassified	Incorrect species	8
+Aspergillus montevidensis	Incorrect species	Unresolved within Aspergillus	596
+Aspergillus montevidensis	Incorrect species	Correct species	8913
+Aspergillus montevidensis	Incorrect species	Incorrect species	340
+Aspergillus niger	Unresolved within Aspergillus	Unresolved within Aspergillus	209741
+Aspergillus niger	Unresolved within Aspergillus	Correct species	22764
+Aspergillus niger	Unresolved within Aspergillus	Incorrect species	962
+Aspergillus niger	Correct species	Unresolved within Aspergillus	33729
+Aspergillus niger	Correct species	Correct species	226030
+Aspergillus niger	Correct species	Incorrect species	1015
+Aspergillus niger	Host-filtered	Host-filtered	85
+Aspergillus niger	Unclassified	Unresolved within Aspergillus	1505
+Aspergillus niger	Unclassified	Correct species	18224
+Aspergillus niger	Unclassified	Unclassified	21733
+Aspergillus niger	Unclassified	Incorrect species	1558
+Aspergillus niger	Incorrect species	Unresolved within Aspergillus	24658
+Aspergillus niger	Incorrect species	Correct species	21946
+Aspergillus niger	Incorrect species	Incorrect species	16050
+Aspergillus ochraceus	Unresolved within Aspergillus	Unresolved within Aspergillus	1340
+Aspergillus ochraceus	Unresolved within Aspergillus	Correct species	1478
+Aspergillus ochraceus	Unresolved within Aspergillus	Incorrect species	51
+Aspergillus ochraceus	Host-filtered	Host-filtered	34
+Aspergillus ochraceus	Unclassified	Unresolved within Aspergillus	49
+Aspergillus ochraceus	Unclassified	Correct species	24442
+Aspergillus ochraceus	Unclassified	Unclassified	11933
+Aspergillus ochraceus	Unclassified	Incorrect species	130
+Aspergillus ochraceus	Incorrect species	Unresolved within Aspergillus	7328
+Aspergillus ochraceus	Incorrect species	Correct species	26838
+Aspergillus ochraceus	Incorrect species	Incorrect species	16377
+Aspergillus sydowii	Unresolved within Aspergillus	Unresolved within Aspergillus	3963
+Aspergillus sydowii	Unresolved within Aspergillus	Correct species	620
+Aspergillus sydowii	Unresolved within Aspergillus	Incorrect species	44
+Aspergillus sydowii	Correct species	Unresolved within Aspergillus	649
+Aspergillus sydowii	Correct species	Correct species	203157
+Aspergillus sydowii	Correct species	Incorrect species	120
+Aspergillus sydowii	Host-filtered	Host-filtered	20
+Aspergillus sydowii	Unclassified	Unresolved within Aspergillus	190
+Aspergillus sydowii	Unclassified	Correct species	11051
+Aspergillus sydowii	Unclassified	Unclassified	16257
+Aspergillus sydowii	Unclassified	Incorrect species	243
+Aspergillus sydowii	Incorrect species	Unresolved within Aspergillus	479
+Aspergillus sydowii	Incorrect species	Correct species	1711
+Aspergillus sydowii	Incorrect species	Incorrect species	1496
+Aspergillus terreus	Unresolved within Aspergillus	Unresolved within Aspergillus	2191
+Aspergillus terreus	Unresolved within Aspergillus	Correct species	394
+Aspergillus terreus	Unresolved within Aspergillus	Incorrect species	51
+Aspergillus terreus	Correct species	Unresolved within Aspergillus	74
+Aspergillus terreus	Correct species	Correct species	488235
+Aspergillus terreus	Correct species	Incorrect species	50
+Aspergillus terreus	Host-filtered	Host-filtered	49
+Aspergillus terreus	Unclassified	Unresolved within Aspergillus	39
+Aspergillus terreus	Unclassified	Correct species	23015
+Aspergillus terreus	Unclassified	Unclassified	81509
+Aspergillus terreus	Unclassified	Incorrect species	285
+Aspergillus terreus	Incorrect species	Unresolved within Aspergillus	221
+Aspergillus terreus	Incorrect species	Correct species	1030
+Aspergillus terreus	Incorrect species	Incorrect species	2857
+Aspergillus tubingensis	Unresolved within Aspergillus	Unresolved within Aspergillus	258811
+Aspergillus tubingensis	Unresolved within Aspergillus	Correct species	17128
+Aspergillus tubingensis	Unresolved within Aspergillus	Incorrect species	560
+Aspergillus tubingensis	Correct species	Unresolved within Aspergillus	294
+Aspergillus tubingensis	Correct species	Correct species	193212
+Aspergillus tubingensis	Correct species	Incorrect species	52
+Aspergillus tubingensis	Host-filtered	Host-filtered	70
+Aspergillus tubingensis	Unclassified	Unresolved within Aspergillus	131
+Aspergillus tubingensis	Unclassified	Correct species	9241
+Aspergillus tubingensis	Unclassified	Unclassified	34734
+Aspergillus tubingensis	Unclassified	Incorrect species	572
+Aspergillus tubingensis	Incorrect species	Unresolved within Aspergillus	17532
+Aspergillus tubingensis	Incorrect species	Correct species	18673
+Aspergillus tubingensis	Incorrect species	Incorrect species	48990
+Aspergillus welwitschiae	Unresolved within Aspergillus	Unresolved within Aspergillus	65937
+Aspergillus welwitschiae	Unresolved within Aspergillus	Correct species	4140
+Aspergillus welwitschiae	Unresolved within Aspergillus	Incorrect species	1701
+Aspergillus welwitschiae	Correct species	Unresolved within Aspergillus	12689
+Aspergillus welwitschiae	Correct species	Correct species	42638
+Aspergillus welwitschiae	Correct species	Incorrect species	2141
+Aspergillus welwitschiae	Host-filtered	Host-filtered	10
+Aspergillus welwitschiae	Unclassified	Unresolved within Aspergillus	672
+Aspergillus welwitschiae	Unclassified	Correct species	3513
+Aspergillus welwitschiae	Unclassified	Unclassified	11846
+Aspergillus welwitschiae	Unclassified	Incorrect species	2262
+Aspergillus welwitschiae	Incorrect species	Unresolved within Aspergillus	10791
+Aspergillus welwitschiae	Incorrect species	Correct species	5106
+Aspergillus welwitschiae	Incorrect species	Incorrect species	16554

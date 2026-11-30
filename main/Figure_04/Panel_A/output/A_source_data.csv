@@ -1,0 +1,21 @@
+database,rank,outcome,reads,pct
+RefSeq+T2T26,Genus level,Correct classification,3852465,93.73394160583942
+RefSeq+T2T26,Genus level,Incorrect classification,0,0
+RefSeq+T2T26,Genus level,Unclassified,256926,6.2512408759124085
+RefSeq+T2T26,Genus level,Host-filtered,609,0.014817518248175182
+RefSeq+T2T26,Genus level,Unresolved within Aspergillus,0,0
+RefSeq-only,Genus level,Correct classification,3692301,89.83700729927007
+RefSeq-only,Genus level,Incorrect classification,0,0
+RefSeq-only,Genus level,Unclassified,417090,10.148175182481753
+RefSeq-only,Genus level,Host-filtered,609,0.014817518248175182
+RefSeq-only,Genus level,Unresolved within Aspergillus,0,0
+RefSeq+T2T26,Species level,Correct classification,2470809,60.11700729927007
+RefSeq+T2T26,Species level,Incorrect classification,164400,4
+RefSeq+T2T26,Species level,Unclassified,256926,6.2512408759124085
+RefSeq+T2T26,Species level,Host-filtered,609,0.014817518248175182
+RefSeq+T2T26,Species level,Unresolved within Aspergillus,1217256,29.616934306569345
+RefSeq-only,Species level,Correct classification,2164558,52.665644768856446
+RefSeq-only,Species level,Incorrect classification,398191,9.688345498783455
+RefSeq-only,Species level,Unclassified,417090,10.148175182481753
+RefSeq-only,Species level,Host-filtered,609,0.014817518248175182
+RefSeq-only,Species level,Unresolved within Aspergillus,1129552,27.48301703163017

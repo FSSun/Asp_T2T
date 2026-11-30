@@ -1,0 +1,1090 @@
+elementID	navisHapID	contigID	elementBegin	elementEnd	Gene_ID	Gene_name	eggnog	Regulation_of_aflatoxin_biosynthesis	azole_resistance	biosynthesis	heat_shock_factor
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000866-T1	ctsD	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000867-T1	cat2	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000868-T1	och2	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000869-T1	gpaA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000870-T1	pmcA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000871-T1	NA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000872-T1	gpgA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000873-T1	NA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000874-T1	NA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000875-T1	gpgA	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000876-T1	sod2	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000877-T1	fmaE	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000878-T1	Afu5g12770-T-p1	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000879-T1	gliG	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000880-T1	tif35	NA				NA
+14Z02321-Fu_s00001	navis0024-hap0005	14Z02321-Fu_contig-2-pilon	2692050	2767932	14Z02321-Fu_FUN-000881-T1	Afu8g00400-T-p1	NA				NA
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008828-T1	Afu5g12720-T-p1	-				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008829-T1	sod1	heat shock factor				yes
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008830-T1	gprK	adenosylhomocysteine nucleosidase activity				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008831-T1	Afu8g00570-T-p1	Pfs, NACHT, and Ankyrin domain protein				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008832-T1	pkaR	PKS_DH				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008833-T1	NA	2OG-Fe(II) oxygenase superfamily				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008834-T1	pacC	KR domain				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008835-T1	tom40	Berberine and berberine like				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008836-T1	Afu4g14820-T-p1	Major Facilitator Superfamily				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008837-T1	NA	NA				NA
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008838-T1	plb1	Encoded by				
+14Z02321-Fu_s00009	navis0038-hap0016	14Z02321-Fu_scaffold-9-pilon	1357453	1423118	14Z02321-Fu_FUN-008839-T1	fleA	BTB/POZ domain				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010182-T1	his3	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains			yes	
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010183-T1	tslA	-				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010184-T1	NA	-				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010185-T1	tpsA	NA			yes	NA
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010186-T1	zrfC	-				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010187-T1	mpkA	Phosphotransferase enzyme family			yes	
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010188-T1	NA	A domain family that is part of the cupin metalloenzyme superfamily.				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010189-T1	NA	NA				NA
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010190-T1	pksP	Patatin-like phospholipase			yes	
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010191-T1	NA	Patatin-like phospholipase				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010192-T1	NA	Patatin-like phospholipase				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010193-T1	kexB	-			yes	
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010194-T1	NA	structural molecule activity				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010195-T1	NA	-				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010196-T1	flcC	NA				NA
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010197-T1	gpgA	Protein of unknown function (DUF3723)				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010198-T1	aspf27	spectrin binding				
+18Z12399-Ni_s00036	navis0019-hap0034	18Z12399-Ni_contig-15+contig-5-pilon	3339751	3406621	18Z12399-Ni_FUN-010199-T1	aspf27	Protein of unknown function (DUF3435)				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004985-T1	gpaA	Protein of unknown function (DUF3435)				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004986-T1	NA	Fungal N-terminal domain of STAND proteins				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004987-T1	gliG	-				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004988-T1	pkaC2	Tannase and feruloyl esterase				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004989-T1	NA	Transporter				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004990-T1	mepB	-				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004991-T1	arp2(ortholog)	Glycosyl hydrolases family 18				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004992-T1	NA	DnaJ molecular chaperone homology domain				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004993-T1	rlmA	NA				NA
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004994-T1	NA	-				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004995-T1	NA	extracellular protein				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004996-T1	NA	extracellular protein				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004997-T1	cyp5081D1	NA				NA
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004998-T1	NA	NA				NA
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-004999-T1	uge3	P21-Rho-binding domain				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005000-T1	NA	Protein of unknown function (DUF3723)				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005001-T1	sidI	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005002-T1	NA	Produces ATP from ADP in the presence of a proton gradient across the membrane				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005003-T1	NA	NA				NA
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005004-T1	luA	-				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005005-T1	NA	V-type proton ATPase catalytic subunit A				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005006-T1	NA	NA				NA
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005007-T1	NA	Fungal specific transcription factor domain				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005008-T1	NA	Transcription factor				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005009-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005010-T1	NA	-				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005011-T1	gpaB	Transcription factor			yes	
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005012-T1	aspf29	Fungal specific transcription factor domain				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005013-T1	NA	Fungal specific transcription factor domain				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005014-T1	NA	Fungal specific transcription factor domain				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005015-T1	NA	MADS				
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005016-T1	NA	NA				NA
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005017-T1	gliC	Major Facilitator Superfamily			yes	
+18Z12399-Ni_s00034	navis0022-hap0033	18Z12399-Ni_contig-5+conitg-9-pilon	4623279	4798548	18Z12399-Ni_FUN-005018-T1	NA	to Saccharomyces cerevisiae UPC2 (YDR213W) and ECM22 (YLR228C)				
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010292-T1	gcd6	Phosphotransferase enzyme family protein				
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010293-T1	Afu5g12770-T-p1	-				
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010294-T1	Afu8g00400-T-p1	-				
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010295-T1	gliJ	NA			yes	NA
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010296-T1	NA	NA				NA
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010297-T1	brx1	-				
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010298-T1	fgaAT	Heterokaryon incompatibility protein (HET)			yes	
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010299-T1	aroC	-			yes	
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010300-T1	gliT	NA			yes	NA
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010301-T1	cyp5081B1	-				
+18Z12399-Ni_s00037	navis0009-hap0035	18Z12399-Ni_scaffold-10-pilon	2611	71016	18Z12399-Ni_FUN-010302-T1	gliK	Protein of unknown function (DUF3435)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006923-T1	aspf26	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006924-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006925-T1	NA	protein BAC82546-Penicillium chrysogenum				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006926-T1	NA	Methyltransferase				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006927-T1	NA	Membrane-tethered transcription factor (SPT23)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006928-T1	NA	finger domain protein				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006929-T1	NA	Encoded by				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006930-T1	NA	Protein of unknown function (DUF3435)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006931-T1	NA	Protein of unknown function (DUF3723)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006932-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006933-T1	NA	Beta-mannosyltransferase involved in cell wall biosynthesis				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006934-T1	NA	heat shock factor				yes
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006935-T1	hapX	NA		yes		NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006936-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006937-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006938-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006939-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006940-T1	Afu8g00430-T-p1	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006941-T1	NA	Hydrophobic surface binding protein A				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006942-T1	NA	Belongs to the Orn Lys Arg decarboxylase class-II family				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006943-T1	NA	Transporter				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006944-T1	NA	BTB/POZ domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006945-T1	NA	Copper amine oxidase, N3 domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006946-T1	Afu8g00500-T-p1	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006947-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006948-T1	NA	Zinc finger, C3HC4 type (RING finger)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006949-T1	mfsB	-		yes		
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006950-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006951-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006952-T1	NA	phosphatidylethanolamine catabolic process				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006953-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006954-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006955-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006956-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006957-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006958-T1	NA	heat shock factor				yes
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006959-T1	NA	WD domain, G-beta repeat				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006960-T1	NA	Encoded by				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006961-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006962-T1	NA	Methyltransferase that performs auto-methylation (By similarity). No other methyl-accepting substrate has been identified yet (By similarity). Component of the velvet transcription factor complex that acts as a global regulator for secondary metabolite gene expression				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006963-T1	NA	HNH endonuclease				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006964-T1	NA	3-5 exonuclease				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006965-T1	pmt1	BTB/POZ domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006966-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006967-T1	NA	Glycosyl hydrolase family 71				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006968-T1	tpcI	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006969-T1	cyp51B	-		yes		
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006970-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006971-T1	NA	retrograde transport, endosome to plasma membrane				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006972-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006973-T1	yap1	Belongs to the heat shock protein 70 family				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006974-T1	NA	Belongs to the TRAFAC class dynamin-like GTPase superfamily. Dynamin Fzo YdjA family				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006975-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006976-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006977-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006978-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006979-T1	NA	Conserved hypothetical protein				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006980-T1	NA	Broad-Complex, Tramtrack and Bric a brac				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006981-T1	NA	heat shock factor				yes
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006982-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006983-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006984-T1	NA	AAA domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006985-T1	NA	RNA dependent RNA polymerase				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006986-T1	NA	RNA helicase (UPF2 interacting domain)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006987-T1	aroB	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006988-T1	NA	Belongs to the TRAFAC class dynamin-like GTPase superfamily. Dynamin Fzo YdjA family				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006989-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006990-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006991-T1	NA	Pfs, NACHT, and Ankyrin domain protein				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006992-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006993-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006994-T1	tpcI	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006995-T1	NA	Glycosyl hydrolase family 71				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006996-T1	NA	Phosphotransferase enzyme family				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006997-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006998-T1	NA	O-acetyl-ADP-ribose deacetylase activity				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-006999-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007000-T1	NA	oligopeptide transporter				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007001-T1	NA	Glycosyl hydrolase family 71				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007002-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007003-T1	NA	Protein of unknown function (DUF4246)				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007004-T1	NA	NA				NA
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007005-T1	NA	Ankyrin repeat				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007006-T1	NA	protein BAC82546-Penicillium chrysogenum				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007007-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007008-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007009-T1	NA	-				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007010-T1	NA	NACHT domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007011-T1	cat1	NACHT domain				
+19AA0382-Fu_s00059	navis0002-hap0037	19AA0382-Fu_contig-15-pilon	11388	420493	19AA0382-Fu_FUN-007012-T1	csn	Protein of unknown function (DUF3435)				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005370-T1	sskB	-				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005371-T1	NA	Ankyrin repeat				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005372-T1	mfsC	ergot alkaloid biosynthetic protein a		yes		
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005373-T1	fpaI	-				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005374-T1	Afu7g05740-T-p1	Phenol 2-monooxygenase				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005375-T1	NA	MFS transporter				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005376-T1	Afu8g00400-T-p1	NAD(P)-binding Rossmann-like domain				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005377-T1	flcB	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005378-T1	mdr2	-		yes		
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005379-T1	hasF	short-chain dehydrogenase				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005380-T1	rbdA	Beta-ketoacyl synthase, C-terminal domain				
+19AA0382-Fu_s00056	navis0023-hap0001	19AA0382-Fu_contig-9-pilon	3468100	3520575	19AA0382-Fu_FUN-005381-T1	hasG	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005287-T1	och4	and Ankyrin domain protein				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005288-T1	NA	Conserved hypothetical protein				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005289-T1	NA	ankyrin repeat protein				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005290-T1	NA	Extracellular salicylate hydroxylase monooxygenase				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005291-T1	crpA	Glycosyl hydrolase family 71				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005292-T1	NA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005293-T1	rho2	phosphatidylethanolamine catabolic process				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005294-T1	areA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005295-T1	fgaCat	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005296-T1	NA	Patatin-like phospholipase				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005297-T1	Afu7g05740-T-p1	protein kinase activity				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005298-T1	NA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005299-T1	pabA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005300-T1	mtfA	structural molecule activity				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005301-T1	NA	Protein of unknown function (DUF3723)				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005302-T1	fmaE	Encoded by				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005303-T1	NA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005304-T1	NA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005305-T1	Afu5g12780-T-p1	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005306-T1	NA	Fic/DOC family				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005307-T1	NA	-				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005308-T1	afmnt3	NA				NA
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005309-T1	cyp5081A1	Sensor histidine kinase response regulator				
+19AA0382-Fu_s00055	navis0010-hap0002	19AA0382-Fu_contig-9-pilon	3213034	3296134	19AA0382-Fu_FUN-005310-T1	pkaC2	Protein of unknown function (DUF3435)				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000015-T1	chsF	-				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000016-T1	NA	WD40 repeat-like protein				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000017-T1	NA	NA				NA
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000018-T1	amcA	Ankyrin repeats (3 copies)				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000019-T1	sidI	Protein tyrosine kinase				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000020-T1	horA	phosphatidylethanolamine catabolic process				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000021-T1	aspf26	Patatin-like phospholipase				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000022-T1	Afu4g14840-T-p1	NA				NA
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000023-T1	NA	NA				NA
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000024-T1	NA	-				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000025-T1	cyp5081B1	-				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000026-T1	aspf1	Involved in spore wall assembly. May be a component of the mitochondrial RNase MRP (MtMRP), a ribonucleoprotein endoribonuclease involved in the cleaving RNA transcripts to generate primers for DNA replication in mitochondria				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000027-T1	gliF	Involved in spore wall assembly. May be a component of the mitochondrial RNase MRP (MtMRP), a ribonucleoprotein endoribonuclease involved in the cleaving RNA transcripts to generate primers for DNA replication in mitochondria				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000028-T1	abcE	Belongs to the peptidase S1B family				
+19AA0419-Fl_s00062	navis0053-hap0090	19AA0419-Fl_contig-1-pilon	49955	83319	19AA0419-Fl_FUN-000029-T1	psoE	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006328-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006329-T1	NA	OTT_1508-like deaminase				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006330-T1	NA	OTT_1508-like deaminase				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006331-T1	aspf11	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006332-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006333-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006334-T1	NA	Phosphotransferase enzyme family				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006335-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006336-T1	NA	Protein of unknown function (DUF3723)				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006337-T1	NA	Protein of unknown function (DUF3723)				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006338-T1	srbB	adenosylhomocysteine nucleosidase activity				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006339-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006340-T1	NA	NA				NA
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006341-T1	tcsB	NA				NA
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006342-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006343-T1	gin4	FAD-binding domain				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006344-T1	NA	FAD-binding domain				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006345-T1	brx1	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006346-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006347-T1	NA	Protein of unknown function (DUF3723)				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006348-T1	NA	Mitogen-activated protein kinase kinase kinase kinase				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006349-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006350-T1	NA	Translation initiation factor				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006351-T1	NA	Zinc-binding dehydrogenase				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006352-T1	NA	Essential component of the vacuolar proton pump (V- ATPase), a multimeric enzyme that catalyzes the translocation of protons across the membranes. Required for assembly and activity of the V-ATPase				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006353-T1	NA	Produces ATP from ADP in the presence of a proton gradient across the membrane				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006354-T1	NA	-				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006355-T1	erg12	Sodium/hydrogen exchanger family				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006356-T1	NA	to Na H antiporter				
+19AA0419-Fl_s00068	navis0006-hap0012	19AA0419-Fl_contig-7-pilon	314114	456034	19AA0419-Fl_FUN-006357-T1	aspf8	-				
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006445-T1	krr1	WD40 repeats				
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006446-T1	gliA	Belongs to the glycosyl hydrolase 12 (cellulase H) family	yes			
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006447-T1	arp1	Endo-1,4-beta-xylanase involved in the hydrolysis of xylan, a major structural heterogeneous polysaccharide found in plant biomass representing the second most abundant polysaccharide in the biosphere, after cellulose				
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006448-T1	Afu5g12790-T-p1	-				
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006449-T1	aspfLPL3	NA				NA
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006450-T1	rho4	Encoded by	yes			
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006451-T1	NA	NA				NA
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006452-T1	NA	NA				NA
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006453-T1	NA	-				
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006454-T1	gstB	Protein kinase domain				
+19AA0419-Fl_s00069	navis0019-hap0015	19AA0419-Fl_contig-7-pilon	721904	765468	19AA0419-Fl_FUN-006455-T1	gliK	Protein of unknown function (DUF3435)				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010775-T1	metAP	Ribonuclease B OB domain				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010776-T1	thtA	-				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010777-T1	arp2	cytochrome P450				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010778-T1	Afu4g14850-T-p1	Metallo-beta-lactamase superfamily				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010779-T1	noc3	Belongs to the short-chain dehydrogenases reductases (SDR) family				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010780-T1	NA	cytochrome P450				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010781-T1	gel3	Cytochrome P450				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010782-T1	pbs2	HAD-like protein	yes			
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010783-T1	afmnt3	Alpha beta hydrolase				
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010784-T1	NA	NA				NA
+19AA0419-Fl_s00071	navis0016-hap0008	19AA0419-Fl_contig-9-pilon	3916213	3949844	19AA0419-Fl_FUN-010785-T1	fdh	Encoded by				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009503-T1	NA	Protein of unknown function (DUF3435)				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009504-T1	phzA	Ankyrin repeat				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009505-T1	sod4	Zinc alcohol dehydrogenase	yes			
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009506-T1	NA	Short-chain dehydrogenase reductase family protein				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009507-T1	NA	transporter				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009508-T1	NA	-				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009509-T1	arpA	Belongs to the GMC oxidoreductase family				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009510-T1	NA	Protein of unknown function (DUF3723)				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009511-T1	pri1	-				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009512-T1	glcA	-	yes			
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009513-T1	gliA	-	yes			
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009514-T1	NA	Encoded by				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009515-T1	NA	BCS1 N terminal				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009516-T1	NA	NA				NA
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009517-T1	NA	-				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009518-T1	cysB	-				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009519-T1	NA	-				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009520-T1	NA	Protein kinase domain				
+19AA0419-Fl_s00070	navis0007-hap0006	19AA0419-Fl_contig-9-pilon	178916	238317	19AA0419-Fl_FUN-009521-T1	brx1	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000393-T1	ilv3b	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000394-T1	steC/ste11	Protein of unknown function (DUF3723)				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000395-T1	NA	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000396-T1	NA	NA				NA
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000397-T1	och1	NA				NA
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000398-T1	pri1	Patatin-like phospholipase				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000399-T1	sidF	FAD-binding domain				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000400-T1	NA	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000401-T1	NA	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000402-T1	NA	Protein tyrosine kinase				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000403-T1	tpcG	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000404-T1	NA	Fic/DOC family				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000405-T1	fleA	heat shock transcription factor				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000406-T1	NA	Protein of unknown function (DUF3435)				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000407-T1	rasA	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000408-T1	pmt4	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000409-T1	mp1	Protein of unknown function (DUF2841)				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000410-T1	NA	NA				NA
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000411-T1	NA	NA				NA
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000412-T1	NA	-				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000413-T1	hasA	protein serine/threonine kinase activity				
+19AA0653-Fu_s00075	navis0006-hap0009	19AA0653-Fu_contig-14-pilon	1160285	1225923	19AA0653-Fu_FUN-000414-T1	cysB	-				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001736-T1	NA	Ankyrin repeat				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001737-T1	mfsC	ergot alkaloid biosynthetic protein a		yes		
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001738-T1	fpaI	-				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001739-T1	Afu7g05740-T-p1	Phenol 2-monooxygenase				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001740-T1	NA	MFS transporter				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001741-T1	Afu8g00400-T-p1	NAD(P)-binding Rossmann-like domain				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001742-T1	flcB	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001743-T1	mdr2	-		yes		
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001744-T1	hasF	short-chain dehydrogenase				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001745-T1	atfB	Beta-ketoacyl synthase, C-terminal domain				
+19AA0653-Fu_s00078	navis0023-hap0001	19AA0653-Fu_contig-15-pilon	3364770	3416005	19AA0653-Fu_FUN-001746-T1	hasG	-				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001314-T1	chsF	Protein kinase domain				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001315-T1	gliK	-				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001316-T1	cyp5081A1	Fic/DOC family				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001317-T1	nudC	-				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001318-T1	fbx15	-				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001319-T1	rodB	Protein of unknown function (DUF3723)				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001320-T1	cyp51B	Protein of unknown function (DUF3723)		yes		
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001321-T1	orlA	Tetratricopeptide repeat				
+19AA0653-Fu_s00077	navis0001-hap0017	19AA0653-Fu_contig-15-pilon	2018239	2098687	19AA0653-Fu_FUN-001322-T1	sdr1	Protein of unknown function (DUF3435)				
+19AA0653-Fu_s00084	navis0137-hap0019	19AA0653-Fu_scaffold-5-pilon	219466	235242	19AA0653-Fu_FUN-008382-T1	gliN	-				
+19AA0653-Fu_s00084	navis0137-hap0019	19AA0653-Fu_scaffold-5-pilon	219466	235242	19AA0653-Fu_FUN-008383-T1	srbA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004438-T1	och4	and Ankyrin domain protein				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004439-T1	NA	Conserved hypothetical protein				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004440-T1	NA	Conserved hypothetical protein				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004441-T1	NA	NA				NA
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004442-T1	NA	ankyrin repeat protein				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004443-T1	NA	Extracellular salicylate hydroxylase monooxygenase				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004444-T1	crpA	Glycosyl hydrolase family 71				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004445-T1	NA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004446-T1	NA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004447-T1	NA	NA				NA
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004448-T1	rho2	phosphatidylethanolamine catabolic process				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004449-T1	areA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004450-T1	easK	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004451-T1	NA	NA				NA
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004452-T1	Afu7g05740-T-p1	protein kinase activity				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004453-T1	NA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004454-T1	mtfA	structural molecule activity				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004455-T1	cysB	Protein of unknown function (DUF3723)				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004456-T1	NA	Protein of unknown function (DUF3723)				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004457-T1	fmaE	Encoded by				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004458-T1	erg12	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004459-T1	NA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004460-T1	Afu5g12780-T-p1	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004461-T1	NA	Fic/DOC family				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004462-T1	NA	-				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004463-T1	NA	NA				NA
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004464-T1	NA	heat shock factor				yes
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004465-T1	NA	Sensor histidine kinase response regulator				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004466-T1	NA	Sensor histidine kinase response regulator				
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004467-T1	ftmPT2	Sensor histidine kinase response regulator			yes	
+19AA0679-Fu_s00090	navis0010-hap0002	19AA0679-Fu_contig-16-pilon	701362	784657	19AA0679-Fu_FUN-004468-T1	pkaC2	Protein of unknown function (DUF3435)				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008220-T1	NA	Ankyrin repeat				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008221-T1	mfsC	ergot alkaloid biosynthetic protein a		yes		
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008222-T1	fpaI	-				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008223-T1	Afu7g05740-T-p1	Phenol 2-monooxygenase				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008224-T1	NA	MFS transporter				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008225-T1	Afu8g00400-T-p1	NAD(P)-binding Rossmann-like domain				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008226-T1	flcB	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008227-T1	mdr2	-		yes		
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008228-T1	hasF	short-chain dehydrogenase				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008229-T1	atfB	Beta-ketoacyl synthase, C-terminal domain				
+19AA0679-Fu_s00093	navis0023-hap0001	19AA0679-Fu_contig-25-pilon	3359910	3407422	19AA0679-Fu_FUN-008230-T1	hasG	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004095-T1	gel5	Protein of unknown function (DUF3435)				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004096-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004097-T1	NA	OST-HTH/LOTUS domain				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004098-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004099-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004100-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004101-T1	NA	AAA domain				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004102-T1	NA	RNA dependent RNA polymerase				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004103-T1	mep20	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004104-T1	NA	Belongs to the TRAFAC class dynamin-like GTPase superfamily. Dynamin Fzo YdjA family				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004105-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004106-T1	NA	Encoded by				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004107-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004108-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004109-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004110-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004111-T1	NA	Methyltransferase domain				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004112-T1	NA	Cytochrome p-450				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004113-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004114-T1	NA	Heterokaryon incompatibility protein (HET)				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004115-T1	NA	Belongs to the glycosyl hydrolase 18 family				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004116-T1	NA	Glycosyl hydrolase family 71				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004117-T1	NA	DJ-1 PfpI family protein				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004118-T1	NA	Enoyl-(Acyl carrier protein) reductase				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004119-T1	sidG	Ankyrin repeat				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004120-T1	NA	Conserved hypothetical protein				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004121-T1	mak5	Ankyrin repeat				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004122-T1	NA	heat shock factor				yes
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004123-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004124-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004125-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004126-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004127-T1	rlmA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004128-T1	NA	phosphatidylethanolamine catabolic process				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004129-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004130-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004131-T1	mfsB	-		yes		
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004132-T1	NA	Zinc finger, C3HC4 type (RING finger)				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004133-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004134-T1	Afu8g00500-T-p1	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004135-T1	NA	Copper amine oxidase, N3 domain				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004136-T1	NA	Transporter				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004137-T1	NA	Belongs to the Orn Lys Arg decarboxylase class-II family				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004138-T1	NA	Hydrophobic surface binding protein A				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004139-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004140-T1	gel4	Ankyrin repeat				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004141-T1	myoB	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004142-T1	NA	Encoded by				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004143-T1	tslA	Serine hydrolase (FSH1)				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004144-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004145-T1	hapX	NA		yes		NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004146-T1	NA	Beta-mannosyltransferase involved in cell wall biosynthesis				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004147-T1	NA	Encoded by				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004148-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004149-T1	NA	Protein of unknown function (DUF3723)				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004150-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004151-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004152-T1	NA	Encoded by				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004153-T1	NA	finger domain protein				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004154-T1	NA	finger domain protein				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004155-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004156-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004157-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004158-T1	NA	Phosphotransferase enzyme family				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004159-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004160-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004161-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004162-T1	NA	Membrane-tethered transcription factor (SPT23)				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004163-T1	NA	NA				NA
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004164-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004165-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004166-T1	NA	-				
+19AA0679-Fu_s00087	navis0002-hap0018	19AA0679-Fu_contig-3-pilon	3460533	3787503	19AA0679-Fu_FUN-004167-T1	aspf26	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011755-T1	gel3	C2H2 finger domain protein				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011756-T1	NA	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011757-T1	pkaR	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011758-T1	metR	Protein tyrosine kinase	yes			
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011759-T1	aspf22	Protein of unknown function (DUF3723)				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011760-T1	hem15	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011761-T1	rho3	-	yes			
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011762-T1	NA	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011763-T1	Afu5g12720-T-p1	FAD-binding domain				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011764-T1	NA	FAD-binding domain				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011765-T1	aspf1	Patatin-like phospholipase				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011766-T1	NA	NA				NA
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011767-T1	amcA	NA				NA
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011768-T1	mirB	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011769-T1	sod1	HMG (high mobility group) box				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011770-T1	mep20	Encoded by				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011771-T1	Afu8g00430-T-p1	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011772-T1	NA	NA				NA
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011773-T1	Afu8g00430-T-p1	-				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011774-T1	NA	Phosphotransferase enzyme family				
+19AA0693-Fl_s00110	navis0033-hap0051	19AA0693-Fl_contig-11-pilon	949688	1015966	19AA0693-Fl_FUN-011775-T1	mnt1	Encoded by				
+19AA0693-Fl_s00097	navis0020-hap0092	19AA0693-Fl_contig-3-pilon	1645740	1695035	NA	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004070-T1	hasH	Serine threonine-protein kinase sgk2				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004071-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004072-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004073-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004074-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004075-T1	NA	protein BAC82546-Penicillium chrysogenum				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004076-T1	NA	protein BAC82546-Penicillium chrysogenum				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004077-T1	NA	finger domain protein				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004078-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004079-T1	NA	A domain family that is part of the cupin metalloenzyme superfamily.				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004080-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004081-T1	NA	NUDIX domain protein				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004082-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004083-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004084-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004085-T1	NA	A domain family that is part of the cupin metalloenzyme superfamily.				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004086-T1	NA	DnaJ molecular chaperone homology domain				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004087-T1	och4	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004088-T1	tcsB	domain protein				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004089-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004090-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004091-T1	mdrA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004092-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004093-T1	chsD	SWI SNF family DNA-dependent ATPase Ris1				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004094-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004095-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004096-T1	gprC	-	yes			
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004097-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004098-T1	NA	phosphatidylethanolamine catabolic process				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004099-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004100-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004101-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004102-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004103-T1	NA	Encoded by				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004104-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004105-T1	NA	Thiamine pyrophosphate enzyme, central domain				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004106-T1	NA	NADH oxidase				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004107-T1	NA	Heme oxygenase				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004108-T1	NA	Beta-mannosyltransferase involved in cell wall biosynthesis				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004109-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004110-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004111-T1	NA	positive regulation of MDA-5 signaling pathway				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004112-T1	ctsD	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004113-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004114-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004115-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004116-T1	NA	phosphatidylethanolamine catabolic process				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004117-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004118-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004119-T1	gprC	-	yes			
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004120-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004121-T1	chsD	SWI SNF family DNA-dependent ATPase Ris1				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004122-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004123-T1	NA	NA				NA
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004124-T1	NA	C6 finger domain protein				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004125-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004126-T1	NA	Encoded by				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004127-T1	pbs2	Protein of unknown function (DUF3723)	yes			
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004128-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004129-T1	NA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004130-T1	Afu4g14840-T-p1	Encoded by				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004131-T1	NA	Protein of unknown function (DUF2786)				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004132-T1	NA	Serine threonine-protein kinase sgk2				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004133-T1	medA	-				
+19AA0693-Fl_s00102	navis0017-hap0093	19AA0693-Fl_contig-5-pilon	1550443	1834035	19AA0693-Fl_FUN-004134-T1	sskB	cytochrome P450				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003886-T1	gliK	Protein of unknown function (DUF3435)				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003887-T1	gstB	Protein kinase domain				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003888-T1	NA	-				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003889-T1	NA	NA				NA
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003890-T1	NA	NA				NA
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003891-T1	rho4	Encoded by	yes			
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003892-T1	gliZ	-				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003893-T1	afmnt2	3-5 exonuclease				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003894-T1	NA	Protein of unknown function TPD sequence-motif				
+19AA0693-Fl_s00101	navis0019-hap0015	19AA0693-Fl_contig-5-pilon	1017803	1053496	19AA0693-Fl_FUN-003895-T1	Afu8g00400-T-p1	WD40 repeats				
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008533-T1	nob1	-				
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008534-T1	cpcB	Involved in spore wall assembly. May be a component of the mitochondrial RNase MRP (MtMRP), a ribonucleoprotein endoribonuclease involved in the cleaving RNA transcripts to generate primers for DNA replication in mitochondria	yes			
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008535-T1	mfsB	Involved in spore wall assembly. May be a component of the mitochondrial RNase MRP (MtMRP), a ribonucleoprotein endoribonuclease involved in the cleaving RNA transcripts to generate primers for DNA replication in mitochondria		yes		
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008536-T1	fleA	NA				NA
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008537-T1	ppoA	NA	yes			NA
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008538-T1	gliN	BCS1 N terminal				
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008539-T1	pfs2	-				
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008540-T1	gel1	-				
+19AA0693-Fl_s00104	navis0014-hap0027	19AA0693-Fl_contig-7-pilon	4663475	4711696	19AA0693-Fl_FUN-008541-T1	glcA	NA	yes			NA
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009233-T1	aspf8	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009234-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009235-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009236-T1	myoB	and Ankyrin domain protein				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009237-T1	och1	geranylgeranyl pyrophosphate synthetase				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009238-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009239-T1	NA	Encoded by				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009240-T1	NA	Mitogen-activated protein kinase kinase kinase kinase				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009241-T1	NA	Protein of unknown function (DUF3723)				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009242-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009243-T1	brx1	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009244-T1	sidD	FAD-binding domain				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009245-T1	NA	Patatin-like phospholipase				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009246-T1	tcsB	NA				NA
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009247-T1	NA	NA				NA
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009248-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009249-T1	afmnt3	NA				NA
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009250-T1	fmaG	adenosylhomocysteine nucleosidase activity				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009251-T1	NA	Protein of unknown function (DUF3723)				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009252-T1	NA	Protein of unknown function (DUF3723)				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009253-T1	tpcL	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009254-T1	ctsD	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009255-T1	Afu5g12750-T-p1	BCS1 N terminal				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009256-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009257-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009258-T1	NA	Phosphotransferase enzyme family				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009259-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009260-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009261-T1	NA	integral membrane protein				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009262-T1	NA	integral membrane protein				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009263-T1	NA	Aegerolysin				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009264-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009265-T1	ptcB	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009266-T1	NA	-				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009267-T1	NA	Zinc-binding dehydrogenase				
+19AA0693-Fl_s00106	navis0006-hap0038	19AA0693-Fl_contig-8-pilon	1789565	1929087	19AA0693-Fl_FUN-009268-T1	NA	NA				NA
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009918-T1	srbA	NA				NA
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009919-T1	rasB	DnaJ domain-containing protein	yes			
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009920-T1	zrfC	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009921-T1	ste7	-	yes			
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009922-T1	esf1	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009923-T1	tif35	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009924-T1	NA	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009925-T1	chsG	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009926-T1	srbA	Encoded by				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009927-T1	calA	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009928-T1	NA	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009929-T1	fma-AT	Protein of unknown function (DUF3723)				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009930-T1	NA	Protein of unknown function (DUF3723)				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009931-T1	rodA	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009932-T1	perA	WD domain, G-beta repeat				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009933-T1	crpA	-				
+19AA0693-Fl_s00108	navis0009-hap0050	19AA0693-Fl_contig-9-pilon	1889944	1940138	19AA0693-Fl_FUN-009934-T1	gliK	Protein of unknown function (DUF3435)				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009806-T1	kexB	Protein of unknown function (DUF3435)			yes	
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009807-T1	rhbA	Encoded by				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009808-T1	NA	BTB/POZ domain				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009809-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009810-T1	cyp5081B1	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009811-T1	NA	MADS				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009812-T1	NA	NB-ARC domain				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009813-T1	hasC	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009814-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009815-T1	NA	C6 transcription factor				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009816-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009817-T1	sidG	positive regulation of hh target transcription factor activity				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009818-T1	pyrG	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains			yes	
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009819-T1	NA	AAA-ATPase AAR34299.1 - Geobacter sulfurreducens				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009820-T1	NA	NUDIX domain				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009821-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009822-T1	NA	transitional stage B cell differentiation				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009823-T1	NA	Encoded by				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009824-T1	NA	Protein of unknown function (DUF3723)				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009825-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009826-T1	tpcL	FAD-binding domain				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009827-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009828-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009829-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009830-T1	fmaD	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009831-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009832-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009833-T1	NA	Zinc finger, C3HC4 type (RING finger)				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009834-T1	pmt1	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009835-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009836-T1	nudC	phosphatidylethanolamine catabolic process				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009837-T1	anp1	NA			yes	NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009838-T1	cipC	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009839-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009840-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009841-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009842-T1	NA	Belongs to the glycosyl hydrolase 18 family				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009843-T1	NA	Flavin reductase like domain				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009844-T1	aspf11	WD40-like Beta Propeller Repeat				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009845-T1	NA	RING finger domain protein				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009846-T1	NA	Transcription factor				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009847-T1	NA	Produces ATP from ADP in the presence of a proton gradient across the membrane				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009848-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009849-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009850-T1	NA	NA				NA
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009851-T1	NA	-				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009852-T1	NA	NACHT domain				
+19AA0847-Ni_s00115	navis0002-hap0028	19AA0847-Ni_contig-17-pilon	3002850	3291877	19AA0847-Ni_FUN-009853-T1	gel5	Protein of unknown function (DUF3435)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009227-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009228-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009229-T1	NA	Ankyrin repeats (3 copies)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009230-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009231-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009232-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009233-T1	NA	FtsJ-like methyltransferase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009234-T1	gliI	Fungal N-terminal domain of STAND proteins			yes	
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009235-T1	NA	BTB/POZ domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009236-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009237-T1	gel5	Protein of unknown function (DUF3435)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009238-T1	NA	DnaJ molecular chaperone homology domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009239-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009240-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009241-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009242-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009243-T1	NA	Myb-like DNA-binding domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009244-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009245-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009246-T1	NA	Protein of unknown function (DUF3723)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009247-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009248-T1	NA	HLH DNA binding domain protein				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009249-T1	NA	Enoyl-(Acyl carrier protein) reductase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009250-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009251-T1	NA	Broad-Complex, Tramtrack and Bric a brac				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009252-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009253-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009254-T1	NA	protein BAC82546-Penicillium chrysogenum				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009255-T1	NA	Lipopolysaccharide kinase (Kdo/WaaP) family				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009256-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009257-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009258-T1	NA	Conserved hypothetical protein				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009259-T1	NA	Belongs to the type-B carboxylesterase lipase family				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009260-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009261-T1	NA	Myb DNA-binding				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009262-T1	NA	Patatin-like phospholipase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009263-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009264-T1	NA	spectrin binding				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009265-T1	NA	Ankyrin repeats (many copies)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009266-T1	NA	protein SPAC15A10.09c - Schizosaccharomyces pombe				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009267-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009268-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009269-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009270-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009271-T1	NA	Transcription factor				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009272-T1	NA	Fungal specific transcription factor domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009273-T1	NA	Encoded by				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009274-T1	NA	Protein tyrosine kinase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009275-T1	NA	OTT_1508-like deaminase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009276-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009277-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009278-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009279-T1	NA	WD domain, G-beta repeat				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009280-T1	NA	spectrin binding				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009281-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009282-T1	NA	Patatin-like phospholipase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009283-T1	NA	Myb DNA-binding				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009284-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009285-T1	NA	Belongs to the type-B carboxylesterase lipase family				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009286-T1	NA	Conserved hypothetical protein				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009287-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009288-T1	NA	Podospora anserina S mat genomic DNA chromosome				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009289-T1	NA	protein BAC82546-Penicillium chrysogenum				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009290-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009291-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009292-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009293-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009294-T1	NA	Enoyl-(Acyl carrier protein) reductase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009295-T1	NA	HLH DNA binding domain protein				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009296-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009297-T1	NA	Protein of unknown function (DUF3723)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009298-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009299-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009300-T1	NA	Myb-like DNA-binding domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009301-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009302-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009303-T1	NA	extracellular protein				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009304-T1	NA	extracellular protein				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009305-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009306-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009307-T1	NA	DnaJ molecular chaperone homology domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009308-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009309-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009310-T1	NA	Belongs to the protein kinase superfamily				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009311-T1	NA	MADS				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009312-T1	laeA	Methyltransferase that performs auto-methylation (By similarity). No other methyl-accepting substrate has been identified yet (By similarity). Component of the velvet transcription factor complex that acts as a global regulator for secondary metabolite gene expression				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009313-T1	NA	Fungal specific transcription factor domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009314-T1	NA	Transcription factor				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009315-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009316-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009317-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009318-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009319-T1	NA	Transcription factor				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009320-T1	NA	Fungal specific transcription factor domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009321-T1	NA	V-type proton ATPase catalytic subunit A				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009322-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009323-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009324-T1	NA	Produces ATP from ADP in the presence of a proton gradient across the membrane				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009325-T1	NA	This magnesium-dependent enzyme catalyzes the hydrolysis of ATP coupled with the transport of calcium				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009326-T1	NA	Protein of unknown function (DUF3723)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009327-T1	NA	P21-Rho-binding domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009328-T1	NA	Protein of unknown function (DUF3723)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009329-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009330-T1	NA	Myb-like DNA-binding domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009331-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009332-T1	NA	Fungal specific transcription factor domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009333-T1	NA	Fungal specific transcription factor domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009334-T1	NA	Transcription factor				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009335-T1	NA	Glycosyltransferase like family 2				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009336-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009337-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009338-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009339-T1	NA	Encoded by				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009340-T1	NA	Protein of unknown function (DUF3659)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009341-T1	NA	Essential component of the vacuolar proton pump (V- ATPase), a multimeric enzyme that catalyzes the translocation of protons across the membranes. Required for assembly and activity of the V-ATPase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009342-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009343-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009344-T1	NA	similarity to negative regulatory protein Hex2 - Saccharomyces cerevisiae				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009345-T1	NA	Encoded by				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009346-T1	NA	Ankyrin repeats (3 copies)				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009347-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009348-T1	NA	NA				NA
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009349-T1	NA	Transcription factor				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009350-T1	NA	Major Facilitator Superfamily				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009351-T1	NA	Nadh flavin oxidoreductase nadh oxidase				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009352-T1	NA	Transcriptional regulator Ngg1				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009353-T1	NA	X-Pro dipeptidyl-peptidase C-terminal non-catalytic domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009354-T1	NA	fungal specific transcription factor				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009355-T1	NA	FAD binding domain				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009356-T1	NA	-				
+19AA0854-Ni_s00125	navis0022-hap0033	19AA0854-Ni_contig-21-pilon	1324856	1898808	19AA0854-Ni_FUN-009357-T1	NA	Protein of unknown function (DUF3435)				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002535-T1	NA	zinc finger				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002536-T1	NA	DnaJ molecular chaperone homology domain				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002537-T1	ftmPT2	-			yes	
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002538-T1	gpaB	NA			yes	NA
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002539-T1	arp2	Patatin-like phospholipase				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002540-T1	pkaR	NA				NA
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002541-T1	pfs2	NA				NA
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002542-T1	fbx23	Belongs to the heat shock protein 70 family				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002543-T1	alg7	Protein of unknown function (DUF3723)				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002544-T1	catA	-				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002545-T1	pmi1	-			yes	
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002546-T1	medA	Protein tyrosine kinase				
+19AA0854-Ni_s00117	navis0021-hap0095	19AA0854-Ni_contig-4-pilon	568320	643041	19AA0854-Ni_FUN-002547-T1	sod1	-				
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000954-T1	aspfPL	Protein of unknown function (DUF3435)				
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000955-T1	cyp5081B1	-				
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000956-T1	aroC	-			yes	
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000957-T1	plb2	-			yes	
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000958-T1	NA	NA				NA
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000959-T1	gliJ	NA			yes	NA
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000960-T1	Afu8g00400-T-p1	-				
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000961-T1	Afu5g12770-T-p1	-				
+19AA0854-Ni_s00126	navis0009-hap0035	19AA0854-Ni_contig9-pilon	3014110	3094282	19AA0854-Ni_FUN-000962-T1	gcd6	Phosphotransferase enzyme family protein				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011845-T1	gel5	Protein of unknown function (DUF3435)				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011846-T1	arp2	WD40-like Beta Propeller Repeat				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011847-T1	mnn9	Encoded by				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011848-T1	NA	-				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011849-T1	yvcA	Belongs to the glycosyl hydrolase 18 family				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011850-T1	Afu4g14840-T-p1	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011851-T1	NA	-				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011852-T1	his3	-			yes	
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011853-T1	anp1	NA			yes	NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011854-T1	nudC	phosphatidylethanolamine catabolic process				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011855-T1	NA	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011856-T1	ftmPT2	-			yes	
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011857-T1	NA	-				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011858-T1	NA	SWI SNF family DNA-dependent ATPase Ris1				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011859-T1	perA	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011860-T1	NA	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011861-T1	gpgA	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011862-T1	tpcL	FAD-binding domain				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011863-T1	rodB	Protein of unknown function (DUF3723)				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011864-T1	Afu5g12770-T-p1	Protein tyrosine kinase				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011865-T1	och1	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011866-T1	rlmA	Encoded by				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011867-T1	zrfA	NA				NA
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011868-T1	aspf11	Encoded by				
+19AA0854-Ni_s00127	navis0002-hap0052	19AA0854-Ni_scaffold-8-pilon	4145372	4334971	19AA0854-Ni_FUN-011869-T1	pyrG	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains			yes	
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006459-T1	fdh	oxidoreductase activity, acting on NAD(P)H, oxygen as acceptor				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006460-T1	chsG	FAD-binding domain				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006461-T1	NA	NA				NA
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006462-T1	afmnt3	Alpha beta hydrolase				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006463-T1	pbs2	HAD-like protein	yes			
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006464-T1	gel3	Cytochrome P450				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006465-T1	NA	cytochrome P450				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006466-T1	noc3	Belongs to the short-chain dehydrogenases reductases (SDR) family				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006467-T1	Afu4g14850-T-p1	Metallo-beta-lactamase superfamily				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006468-T1	arp2	cytochrome P450				
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006469-T1	aspf27	NA				NA
+19Z10672-Fl_s00146	navis0016-hap0008	19Z10672-Fl_contig-6-pilon	674006	707691	19Z10672-Fl_FUN-006470-T1	thtA	-				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010142-T1	mecA	Belongs to the protein kinase superfamily				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010143-T1	aspfPUP	FR47-like protein				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010144-T1	anp1	short chain dehydrogenase			yes	
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010145-T1	cyp51A	Endonuclease-reverse transcriptase		yes		
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010146-T1	gcd6	-				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010147-T1	rhbA	Encoded by				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010148-T1	mnn9	-				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010149-T1	Afu5g12710-T-p1	positive regulation of hh target transcription factor activity				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010150-T1	laeA	-				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010151-T1	gliK	Mitochondrial chaperone BCS1				
+19Z10672-Fl_s00147	navis0109-hap0013	19Z10672-Fl_contig-8-pilon	6152129	6191826	19Z10672-Fl_FUN-010152-T1	NA	Encoded by				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001650-T1	och4	and Ankyrin domain protein				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001651-T1	bck1	and Ankyrin domain protein				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001652-T1	NA	Conserved hypothetical protein				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001653-T1	NA	Conserved hypothetical protein				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001654-T1	NA	NA				NA
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001655-T1	NA	ankyrin repeat protein				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001656-T1	NA	Extracellular salicylate hydroxylase monooxygenase				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001657-T1	crpA	Glycosyl hydrolase family 71				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001658-T1	NA	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001659-T1	NA	NA				NA
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001660-T1	rho2	phosphatidylethanolamine catabolic process				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001661-T1	areA	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001662-T1	easK	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001663-T1	NA	NA				NA
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001664-T1	Afu7g05740-T-p1	protein kinase activity				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001665-T1	NA	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001666-T1	NA	structural molecule activity				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001667-T1	NA	NA				NA
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001668-T1	cysB	Protein of unknown function (DUF3723)				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001669-T1	NA	Protein of unknown function (DUF3723)				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001670-T1	fmaE	Encoded by				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001671-T1	NA	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001672-T1	Afu5g12780-T-p1	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001673-T1	NA	Fic/DOC family				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001674-T1	NA	-				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001675-T1	NA	NA				NA
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001676-T1	NA	heat shock factor				yes
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001677-T1	mak5	Sensor histidine kinase response regulator				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001678-T1	cyp5081A1	Sensor histidine kinase response regulator				
+21Z01953-Fu_s00176	navis0010-hap0002	21Z01953-Fu_contig-1-pilon	314679	398025	21Z01953-Fu_FUN-001679-T1	pkaC2	Protein of unknown function (DUF3435)				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006905-T1	aspf26	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006906-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006907-T1	NA	protein BAC82546-Penicillium chrysogenum				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006908-T1	NA	Membrane-tethered transcription factor (SPT23)				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006909-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006910-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006911-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006912-T1	NA	Phosphotransferase enzyme family				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006913-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006914-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006915-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006916-T1	NA	finger domain protein				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006917-T1	NA	Encoded by				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006918-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006919-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006920-T1	NA	Protein of unknown function (DUF3723)				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006921-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006922-T1	NA	Beta-mannosyltransferase involved in cell wall biosynthesis				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006923-T1	hapX	NA		yes		NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006924-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006925-T1	NA	Encoded by				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006926-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006927-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006928-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006929-T1	NA	Hydrophobic surface binding protein A				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006930-T1	NA	Belongs to the Orn Lys Arg decarboxylase class-II family				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006931-T1	NA	Transporter				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006932-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006933-T1	NA	Copper amine oxidase, N3 domain				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006934-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006935-T1	NA	Zinc finger, C3HC4 type (RING finger)				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006936-T1	mfsB	-		yes		
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006937-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006938-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006939-T1	nudC	phosphatidylethanolamine catabolic process				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006940-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006941-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006942-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006943-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006944-T1	NA	heat shock factor				yes
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006945-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006946-T1	mak5	Ankyrin repeat				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006947-T1	NA	Ankyrin repeat				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006948-T1	NA	DJ-1 PfpI family protein				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006949-T1	NA	Glycosyl hydrolase family 71				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006950-T1	NA	Belongs to the glycosyl hydrolase 18 family				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006951-T1	NA	Heterokaryon incompatibility protein (HET)				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006952-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006953-T1	NA	Methyltransferase domain				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006954-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006955-T1	NA	Pfs, NACHT, and Ankyrin domain protein				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006956-T1	NA	Encoded by				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006957-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006958-T1	NA	Belongs to the TRAFAC class dynamin-like GTPase superfamily. Dynamin Fzo YdjA family				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006959-T1	mep20	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006960-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006961-T1	NA	RNA dependent RNA polymerase				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006962-T1	NA	AAA domain				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006963-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006964-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006965-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006966-T1	NA	NA				NA
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006967-T1	NA	-				
+21Z01953-Fu_s00181	navis0002-hap0018	21Z01953-Fu_contig-9-pilon	4097774	4423475	21Z01953-Fu_FUN-006968-T1	gel5	Protein of unknown function (DUF3435)				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005776-T1	hasG	-				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005777-T1	atfB	Beta-ketoacyl synthase, C-terminal domain				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005778-T1	hasF	short-chain dehydrogenase				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005779-T1	mdr2	-		yes		
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005780-T1	flcB	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005781-T1	Afu8g00400-T-p1	NAD(P)-binding Rossmann-like domain				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005782-T1	NA	MFS transporter				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005783-T1	Afu7g05740-T-p1	Phenol 2-monooxygenase				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005784-T1	fpaI	-				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005785-T1	mfsC	ergot alkaloid biosynthetic protein a		yes		
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005786-T1	NA	Ankyrin repeat				
+21Z01953-Fu_s00178	navis0023-hap0001	21Z01953-Fu_contig-9-pilon	722582	770092	21Z01953-Fu_FUN-005787-T1	NA	ATP binding				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007592-T1	gliZ	Encoded by				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007593-T1	aceA	Protein kinase domain				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007594-T1	gliK	-				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007595-T1	Afu8g00400-T-p1	-				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007596-T1	fbx15	-				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007597-T1	sreA	Protein of unknown function (DUF3723)				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007598-T1	cyp51B	NA		yes		NA
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007599-T1	orlA	Tetratricopeptide repeat				
+21Z11876-Fu_s00227	navis0001-hap0017	21Z11876-Fu_contig-15+contig-16+contig-13-pilon	2017475	2078643	21Z11876-Fu_FUN-007600-T1	sdr1	Protein of unknown function (DUF3435)				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008864-T1	fleA	BTB/POZ domain				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008865-T1	plb1	Encoded by				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008866-T1	NA	NA				NA
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008867-T1	Afu4g14820-T-p1	Major Facilitator Superfamily				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008868-T1	tom40	Berberine and berberine like				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008869-T1	pacC	KR domain				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008870-T1	NA	2OG-Fe(II) oxygenase superfamily				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008871-T1	pkaR	PKS_DH				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008872-T1	Afu8g00570-T-p1	Pfs, NACHT, and Ankyrin domain protein				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008873-T1	gprK	adenosylhomocysteine nucleosidase activity				
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008874-T1	sod1	heat shock factor				yes
+21Z11876-Fu_s00229	navis0038-hap0016	21Z11876-Fu_scaffold-7-pilon	1915437	1974445	21Z11876-Fu_FUN-008875-T1	Afu5g12720-T-p1	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008285-T1	gel5	Protein of unknown function (DUF3435)				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008286-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008287-T1	NA	OST-HTH/LOTUS domain				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008288-T1	NA	Carbohydrate-binding module family 13				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008289-T1	mpkB	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008290-T1	sdr1	Belongs to the TRAFAC class dynamin-like GTPase superfamily. Dynamin Fzo YdjA family				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008291-T1	NA	Belongs to the heat shock protein 70 family				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008292-T1	pmt4	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008293-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008294-T1	NA	heat shock factor				yes
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008295-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008296-T1	NA	Belongs to the small heat shock protein (HSP20) family				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008297-T1	trr1	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008298-T1	csn	50S ribosome-binding GTPase				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008299-T1	sec31	Domain of unknown function (DUF3597)				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008300-T1	NA	retrograde transport, endosome to plasma membrane				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008301-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008302-T1	NA	Encoded by				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008303-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008304-T1	NA	Cytochrome p-450				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008305-T1	NA	Glycosyl hydrolase family 71				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008306-T1	aspf4	Conserved hypothetical protein				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008307-T1	NA	Methyltransferase that performs auto-methylation (By similarity). No other methyl-accepting substrate has been identified yet (By similarity). Component of the velvet transcription factor complex that acts as a global regulator for secondary metabolite gene expression				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008308-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008309-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008310-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008311-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008312-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008313-T1	NA	phosphatidylethanolamine catabolic process				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008314-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008315-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008316-T1	mfsB	-		yes		
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008317-T1	NA	Zinc finger, C3HC4 type (RING finger)				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008318-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008319-T1	Afu8g00500-T-p1	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008320-T1	NA	Copper amine oxidase, N3 domain				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008321-T1	NA	BTB/POZ domain				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008322-T1	NA	Major Facilitator Superfamily				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008323-T1	NA	Belongs to the Orn Lys Arg decarboxylase class-II family				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008324-T1	NA	Hydrophobic surface binding protein A				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008325-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008326-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008327-T1	NA	Encoded by				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008328-T1	tslA	Serine hydrolase (FSH1)				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008329-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008330-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008331-T1	hapX	NA		yes		NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008332-T1	NA	Beta-mannosyltransferase involved in cell wall biosynthesis				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008333-T1	NA	Encoded by				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008334-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008335-T1	NA	Protein of unknown function (DUF3723)				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008336-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008337-T1	NA	Encoded by				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008338-T1	NA	finger domain protein				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008339-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008340-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008341-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008342-T1	NA	Phosphotransferase enzyme family				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008343-T1	NA	NA				NA
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008344-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008345-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008346-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008347-T1	NA	Membrane-tethered transcription factor (SPT23)				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008348-T1	NA	Methyltransferase domain				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008349-T1	NA	protein BAC82546-Penicillium chrysogenum				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008350-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008351-T1	aspf8	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008352-T1	NA	-				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008353-T1	aspf26	SANT  SWI3, ADA2, N-CoR and TFIIIB DNA-binding domains				
+21Z11876-Fu_s00228	navis0002-hap0018	21Z11876-Fu_scaffold-7-pilon	86192	381521	21Z11876-Fu_FUN-008354-T1	NA	NA				NA
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002475-T1	hasG	-				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002476-T1	rbdA	Beta-ketoacyl synthase, C-terminal domain				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002477-T1	hasF	short-chain dehydrogenase				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002478-T1	mdr2	-		yes		
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002479-T1	flcB	GAL4-like Zn(II)2Cys6 (or C6 zinc) binuclear cluster DNA-binding domain				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002480-T1	Afu8g00400-T-p1	NAD(P)-binding Rossmann-like domain				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002481-T1	NA	MFS transporter				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002482-T1	tpcL	Phenol 2-monooxygenase				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002483-T1	fpaI	-				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002484-T1	mfsC	ergot alkaloid biosynthetic protein a		yes		
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002485-T1	NA	Ankyrin repeat				
+22Z14730-Fu_s00245	navis0023-hap0001	22Z14730-Fu_contig-4-pilon	841773	889267	22Z14730-Fu_FUN-002486-T1	cyp5081C1	ATP binding				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002906-T1	Afu5g12790-T-p1	NA				NA
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002907-T1	sdr1	Protein of unknown function (DUF3435)				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002908-T1	fmaE	Protein of unknown function (DUF3435)				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002909-T1	orlA	Tetratricopeptide repeat				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002910-T1	cyp51B	NA		yes		NA
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002911-T1	aspfAT	Protein of unknown function (DUF3723)				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002912-T1	fbx15	-				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002913-T1	aspf1	Fic/DOC family				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002914-T1	gliK	-				
+22Z14730-Fu_s00246	navis0001-hap0017	22Z14730-Fu_contig-4-pilon	2197106	2256831	22Z14730-Fu_FUN-002915-T1	chsF	Protein kinase domain				

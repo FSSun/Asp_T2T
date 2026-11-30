@@ -1,0 +1,12 @@
+.DS_Store
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.fasta
+*.fa
+*.fna
+SERVER_SOURCE_CATALOG.tsv
+PROJECT_SCRIPT_CATALOG.tsv

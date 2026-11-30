@@ -1,0 +1,9 @@
+predicted	reads	pct	database	rank	target_species
+Aspergillus welwitschiae	49078	8.179666666666666	RefSeq-only	1	Aspergillus niger
+Aspergillus luchuensis	3873	0.6455	RefSeq-only	2	Aspergillus niger
+Aspergillus brasiliensis	2635	0.43916666666666665	RefSeq-only	3	Aspergillus niger
+Others	7068	1.178	RefSeq-only	4	Aspergillus niger
+Aspergillus welwitschiae	11636	1.9393333333333334	RefSeq+T2T26	1	Aspergillus niger
+Aspergillus luchuensis	2500	0.4166666666666667	RefSeq+T2T26	2	Aspergillus niger
+Aspergillus brasiliensis	1115	0.18583333333333332	RefSeq+T2T26	3	Aspergillus niger
+Others	4334	0.7223333333333334	RefSeq+T2T26	4	Aspergillus niger

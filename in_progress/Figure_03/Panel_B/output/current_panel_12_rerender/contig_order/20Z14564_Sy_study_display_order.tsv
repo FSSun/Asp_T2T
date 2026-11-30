@@ -1,0 +1,11 @@
+display_order	study_contig	length_bp	dominant_anchor	anchor_index	anchor_midpoint	aligned_bp	forward_bp	reverse_bp	display_reverse	n_anchor_contigs	input_order	sample_id
+1	ptg000048l_pilon	42880	ptg000048l_pilon	1	NA	NA	NA	NA	FALSE	1	1	20Z14564_Sy
+2	contig_9_pilon	3688394	contig_9_pilon	2	NA	NA	NA	NA	FALSE	1	2	20Z14564_Sy
+3	contig_6_pilon	4308623	contig_6_pilon	3	NA	NA	NA	NA	FALSE	1	3	20Z14564_Sy
+4	contig_5_pilon	5224644	contig_5_pilon	4	NA	NA	NA	NA	FALSE	1	4	20Z14564_Sy
+5	contig_4_pilon	5822147	contig_4_pilon	5	NA	NA	NA	NA	FALSE	1	5	20Z14564_Sy
+6	contig_2_pilon	2399891	contig_2_pilon	6	NA	NA	NA	NA	FALSE	1	6	20Z14564_Sy
+7	contig_14_pilon	1057752	contig_14_pilon	7	NA	NA	NA	NA	FALSE	1	7	20Z14564_Sy
+8	contig_13_pilon	2742832	contig_13_pilon	8	NA	NA	NA	NA	FALSE	1	8	20Z14564_Sy
+9	contig_11_pilon	4425308	contig_11_pilon	9	NA	NA	NA	NA	FALSE	1	9	20Z14564_Sy
+10	contig_10_pilon	5482950	contig_10_pilon	10	NA	NA	NA	NA	FALSE	1	10	20Z14564_Sy

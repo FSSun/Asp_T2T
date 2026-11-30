@@ -1,0 +1,13 @@
+sample_id	species_label	reference_accession	ncbi_gene_count	gff_source
+16R08468_Le	A. lentulus	GCA_010724455.1	10405	Aspergillus_lentulus_GCA_010724455.1/Aspergillus_lentulus.gff3
+18Z12399_Ni	A. niger	GCA_000002855.2	10422	Aspergillus_niger_GCA_000002855.2/Aspergillus_niger.gff3
+19AA0161_Ja	A. japonicus	GCA_003184785.1	11147	Aspergillus_japonicus_GCA_003184785.1/Aspergillus_japonicus.gff3
+19AA0610_Ac	A. aculeatinus	GCA_003184765.1	12351	A_aculeatinus_GCA_003184765.1/A_aculeatinus.gff3
+19AA0847_Ni	A. welwitschiae	GCA_003344945.1	13952	A_welwitschiae_GCA_003344945.1/A_welwitschiae.gff3
+19AA0888_Tu	A. tubingensis	GCA_013340325.1	10650	Aspergillus_tubingensis_GCA_013340325.1/Aspergillus_tubingensis.gff3
+19Z06518_CL	A. clavatus	GCA_000002715.1	8806	Aspergillus_clavatus_GCA_000002715.1/Aspergillus_clavatus.gff3
+19Z08204_Ve	A. creber	GCA_021436935.1		Not counted in the archived plotting script; no mapped GFF input
+20Z14564_Sy	A. sydowii	GCA_001890705.1	12521	Aspergillus_sydowii_GCA_001890705.1/Aspergillus_sydowii.gff3
+21R00137_Te	A. terreus	GCA_000149615.1	10722	Aspergillus_terreus_GCA_000149615.1/Aspergillus_terreus.gff3
+21Z08631_Mo	A. montevidensis	GCA_020826735.1		Not counted in the archived plotting script; no mapped GFF input
+21Z18711_Oc	A. ochraceus	GCA_004849945.1	11348	Aspergillus_ochraceus_GCA_004849945.1/Aspergillus_ochraceus.gff3

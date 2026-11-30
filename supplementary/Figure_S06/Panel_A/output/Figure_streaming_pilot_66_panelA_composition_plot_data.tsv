@@ -1,0 +1,131 @@
+Target_species	Database	N_biosamples	Assignment	Fraction	Database_label
+Aspergillus_creber	RefSeq	3	Correct species	0	RefSeq
+Aspergillus_creber	RefSeq	3	Wrong species	0.9136	RefSeq
+Aspergillus_creber	RefSeq	3	Higher-rank unresolved	0.006966666666666667	RefSeq
+Aspergillus_creber	RefSeq	3	Unclassified	0.07663333333333333	RefSeq
+Aspergillus_creber	RefSeq	3	Host-filtered	0.0028	RefSeq
+Aspergillus_creber	RefSeq_T2T26	3	Correct species	0.24383333333333335	RefSeq+T2T26
+Aspergillus_creber	RefSeq_T2T26	3	Wrong species	0.6743666666666667	RefSeq+T2T26
+Aspergillus_creber	RefSeq_T2T26	3	Higher-rank unresolved	0.024833333333333332	RefSeq+T2T26
+Aspergillus_creber	RefSeq_T2T26	3	Unclassified	0.05416666666666667	RefSeq+T2T26
+Aspergillus_creber	RefSeq_T2T26	3	Host-filtered	0.0028	RefSeq+T2T26
+Aspergillus_montevidensis	RefSeq	3	Correct species	0	RefSeq
+Aspergillus_montevidensis	RefSeq	3	Wrong species	0.7436333333333334	RefSeq
+Aspergillus_montevidensis	RefSeq	3	Higher-rank unresolved	0.03526666666666667	RefSeq
+Aspergillus_montevidensis	RefSeq	3	Unclassified	0.2172	RefSeq
+Aspergillus_montevidensis	RefSeq	3	Host-filtered	0.0039	RefSeq
+Aspergillus_montevidensis	RefSeq_T2T26	3	Correct species	0.9432333333333334	RefSeq+T2T26
+Aspergillus_montevidensis	RefSeq_T2T26	3	Wrong species	0.0148	RefSeq+T2T26
+Aspergillus_montevidensis	RefSeq_T2T26	3	Higher-rank unresolved	0.0141	RefSeq+T2T26
+Aspergillus_montevidensis	RefSeq_T2T26	3	Unclassified	0.023966666666666667	RefSeq+T2T26
+Aspergillus_montevidensis	RefSeq_T2T26	3	Host-filtered	0.0039	RefSeq+T2T26
+Aspergillus_ochraceus	RefSeq	2	Correct species	0	RefSeq
+Aspergillus_ochraceus	RefSeq	2	Wrong species	0.7953749999999999	RefSeq
+Aspergillus_ochraceus	RefSeq	2	Higher-rank unresolved	0.06785	RefSeq
+Aspergillus_ochraceus	RefSeq	2	Unclassified	0.133575	RefSeq
+Aspergillus_ochraceus	RefSeq	2	Host-filtered	0.0031999999999999997	RefSeq
+Aspergillus_ochraceus	RefSeq_T2T26	2	Correct species	0.43105	RefSeq+T2T26
+Aspergillus_ochraceus	RefSeq_T2T26	2	Wrong species	0.43105	RefSeq+T2T26
+Aspergillus_ochraceus	RefSeq_T2T26	2	Higher-rank unresolved	0.10214999999999999	RefSeq+T2T26
+Aspergillus_ochraceus	RefSeq_T2T26	2	Unclassified	0.03255	RefSeq+T2T26
+Aspergillus_ochraceus	RefSeq_T2T26	2	Host-filtered	0.0031999999999999997	RefSeq+T2T26
+Aspergillus_felis	RefSeq	4	Correct species	0	RefSeq
+Aspergillus_felis	RefSeq	4	Wrong species	0.8176749999999999	RefSeq
+Aspergillus_felis	RefSeq	4	Higher-rank unresolved	0.085775	RefSeq
+Aspergillus_felis	RefSeq	4	Unclassified	0.09407499999999999	RefSeq
+Aspergillus_felis	RefSeq	4	Host-filtered	0.0024749999999999998	RefSeq
+Aspergillus_felis	RefSeq_T2T26	4	Correct species	0.473625	RefSeq+T2T26
+Aspergillus_felis	RefSeq_T2T26	4	Wrong species	0.354275	RefSeq+T2T26
+Aspergillus_felis	RefSeq_T2T26	4	Higher-rank unresolved	0.100825	RefSeq+T2T26
+Aspergillus_felis	RefSeq_T2T26	4	Unclassified	0.0688	RefSeq+T2T26
+Aspergillus_felis	RefSeq_T2T26	4	Host-filtered	0.0024749999999999998	RefSeq+T2T26
+Aspergillus_aculeatinus	RefSeq	1	Correct species	0.7799	RefSeq
+Aspergillus_aculeatinus	RefSeq	1	Wrong species	0.0815	RefSeq
+Aspergillus_aculeatinus	RefSeq	1	Higher-rank unresolved	0.0685	RefSeq
+Aspergillus_aculeatinus	RefSeq	1	Unclassified	0.0661	RefSeq
+Aspergillus_aculeatinus	RefSeq	1	Host-filtered	0.004	RefSeq
+Aspergillus_aculeatinus	RefSeq_T2T26	1	Correct species	0.8713	RefSeq+T2T26
+Aspergillus_aculeatinus	RefSeq_T2T26	1	Wrong species	0.0249	RefSeq+T2T26
+Aspergillus_aculeatinus	RefSeq_T2T26	1	Higher-rank unresolved	0.0865	RefSeq+T2T26
+Aspergillus_aculeatinus	RefSeq_T2T26	1	Unclassified	0.0133	RefSeq+T2T26
+Aspergillus_aculeatinus	RefSeq_T2T26	1	Host-filtered	0.004	RefSeq+T2T26
+Aspergillus_welwitschiae	RefSeq	6	Correct species	0.46130000000000004	RefSeq
+Aspergillus_welwitschiae	RefSeq	6	Wrong species	0.35531666666666667	RefSeq
+Aspergillus_welwitschiae	RefSeq	6	Higher-rank unresolved	0.13601666666666667	RefSeq
+Aspergillus_welwitschiae	RefSeq	6	Unclassified	0.041633333333333335	RefSeq
+Aspergillus_welwitschiae	RefSeq	6	Host-filtered	0.005733333333333333	RefSeq
+Aspergillus_welwitschiae	RefSeq_T2T26	6	Correct species	0.4577	RefSeq+T2T26
+Aspergillus_welwitschiae	RefSeq_T2T26	6	Wrong species	0.29296666666666665	RefSeq+T2T26
+Aspergillus_welwitschiae	RefSeq_T2T26	6	Higher-rank unresolved	0.21660000000000001	RefSeq+T2T26
+Aspergillus_welwitschiae	RefSeq_T2T26	6	Unclassified	0.027	RefSeq+T2T26
+Aspergillus_welwitschiae	RefSeq_T2T26	6	Host-filtered	0.005733333333333333	RefSeq+T2T26
+Aspergillus_sydowii	RefSeq	2	Correct species	0.86235	RefSeq
+Aspergillus_sydowii	RefSeq	2	Wrong species	0.0554	RefSeq
+Aspergillus_sydowii	RefSeq	2	Higher-rank unresolved	0.016649999999999998	RefSeq
+Aspergillus_sydowii	RefSeq	2	Unclassified	0.0633	RefSeq
+Aspergillus_sydowii	RefSeq	2	Host-filtered	0.0023	RefSeq
+Aspergillus_sydowii	RefSeq_T2T26	2	Correct species	0.9136500000000001	RefSeq+T2T26
+Aspergillus_sydowii	RefSeq_T2T26	2	Wrong species	0.0259	RefSeq+T2T26
+Aspergillus_sydowii	RefSeq_T2T26	2	Higher-rank unresolved	0.02145	RefSeq+T2T26
+Aspergillus_sydowii	RefSeq_T2T26	2	Unclassified	0.036699999999999997	RefSeq+T2T26
+Aspergillus_sydowii	RefSeq_T2T26	2	Host-filtered	0.0023	RefSeq+T2T26
+Aspergillus_lentulus	RefSeq	7	Correct species	0.9036142857142857	RefSeq
+Aspergillus_lentulus	RefSeq	7	Wrong species	0.04145714285714286	RefSeq
+Aspergillus_lentulus	RefSeq	7	Higher-rank unresolved	0.026042857142857142	RefSeq
+Aspergillus_lentulus	RefSeq	7	Unclassified	0.025457142857142855	RefSeq
+Aspergillus_lentulus	RefSeq	7	Host-filtered	0.0034285714285714284	RefSeq
+Aspergillus_lentulus	RefSeq_T2T26	7	Correct species	0.9308428571428572	RefSeq+T2T26
+Aspergillus_lentulus	RefSeq_T2T26	7	Wrong species	0.019485714285714287	RefSeq+T2T26
+Aspergillus_lentulus	RefSeq_T2T26	7	Higher-rank unresolved	0.030157142857142858	RefSeq+T2T26
+Aspergillus_lentulus	RefSeq_T2T26	7	Unclassified	0.016085714285714287	RefSeq+T2T26
+Aspergillus_lentulus	RefSeq_T2T26	7	Host-filtered	0.0034285714285714284	RefSeq+T2T26
+Aspergillus_tubingensis	RefSeq	12	Correct species	0.6066166666666667	RefSeq
+Aspergillus_tubingensis	RefSeq	12	Wrong species	0.22109166666666666	RefSeq
+Aspergillus_tubingensis	RefSeq	12	Higher-rank unresolved	0.14776666666666666	RefSeq
+Aspergillus_tubingensis	RefSeq	12	Unclassified	0.020766666666666666	RefSeq
+Aspergillus_tubingensis	RefSeq	12	Host-filtered	0.003758333333333333	RefSeq
+Aspergillus_tubingensis	RefSeq_T2T26	12	Correct species	0.725275	RefSeq+T2T26
+Aspergillus_tubingensis	RefSeq_T2T26	12	Wrong species	0.10561666666666666	RefSeq+T2T26
+Aspergillus_tubingensis	RefSeq_T2T26	12	Higher-rank unresolved	0.14953333333333332	RefSeq+T2T26
+Aspergillus_tubingensis	RefSeq_T2T26	12	Unclassified	0.015816666666666666	RefSeq+T2T26
+Aspergillus_tubingensis	RefSeq_T2T26	12	Host-filtered	0.003758333333333333	RefSeq+T2T26
+Aspergillus_terreus	RefSeq	5	Correct species	0.72694	RefSeq
+Aspergillus_terreus	RefSeq	5	Wrong species	0.20356000000000002	RefSeq
+Aspergillus_terreus	RefSeq	5	Higher-rank unresolved	0.00462	RefSeq
+Aspergillus_terreus	RefSeq	5	Unclassified	0.06332	RefSeq
+Aspergillus_terreus	RefSeq	5	Host-filtered	0.00156	RefSeq
+Aspergillus_terreus	RefSeq_T2T26	5	Correct species	0.73974	RefSeq+T2T26
+Aspergillus_terreus	RefSeq_T2T26	5	Wrong species	0.20484	RefSeq+T2T26
+Aspergillus_terreus	RefSeq_T2T26	5	Higher-rank unresolved	0.0047599999999999995	RefSeq+T2T26
+Aspergillus_terreus	RefSeq_T2T26	5	Unclassified	0.0491	RefSeq+T2T26
+Aspergillus_terreus	RefSeq_T2T26	5	Host-filtered	0.00156	RefSeq+T2T26
+Aspergillus_niger	RefSeq	8	Correct species	0.6583125	RefSeq
+Aspergillus_niger	RefSeq	8	Wrong species	0.146625	RefSeq
+Aspergillus_niger	RefSeq	8	Higher-rank unresolved	0.1489625	RefSeq
+Aspergillus_niger	RefSeq	8	Unclassified	0.0415875	RefSeq
+Aspergillus_niger	RefSeq	8	Host-filtered	0.0045125	RefSeq
+Aspergillus_niger	RefSeq_T2T26	8	Correct species	0.663025	RefSeq+T2T26
+Aspergillus_niger	RefSeq_T2T26	8	Wrong species	0.08688749999999999	RefSeq+T2T26
+Aspergillus_niger	RefSeq_T2T26	8	Higher-rank unresolved	0.21284999999999998	RefSeq+T2T26
+Aspergillus_niger	RefSeq_T2T26	8	Unclassified	0.032725	RefSeq+T2T26
+Aspergillus_niger	RefSeq_T2T26	8	Host-filtered	0.0045125	RefSeq+T2T26
+Aspergillus_flavus	RefSeq	6	Correct species	0.20905	RefSeq
+Aspergillus_flavus	RefSeq	6	Wrong species	0.3299666666666667	RefSeq
+Aspergillus_flavus	RefSeq	6	Higher-rank unresolved	0.4345	RefSeq
+Aspergillus_flavus	RefSeq	6	Unclassified	0.0206	RefSeq
+Aspergillus_flavus	RefSeq	6	Host-filtered	0.005883333333333333	RefSeq
+Aspergillus_flavus	RefSeq_T2T26	6	Correct species	0.32816666666666666	RefSeq+T2T26
+Aspergillus_flavus	RefSeq_T2T26	6	Wrong species	0.11216666666666666	RefSeq+T2T26
+Aspergillus_flavus	RefSeq_T2T26	6	Higher-rank unresolved	0.5373333333333333	RefSeq+T2T26
+Aspergillus_flavus	RefSeq_T2T26	6	Unclassified	0.01645	RefSeq+T2T26
+Aspergillus_flavus	RefSeq_T2T26	6	Host-filtered	0.005883333333333333	RefSeq+T2T26
+Aspergillus_fumigatus	RefSeq	6	Correct species	0.90695	RefSeq
+Aspergillus_fumigatus	RefSeq	6	Wrong species	0.03716666666666667	RefSeq
+Aspergillus_fumigatus	RefSeq	6	Higher-rank unresolved	0.033183333333333336	RefSeq
+Aspergillus_fumigatus	RefSeq	6	Unclassified	0.019333333333333334	RefSeq
+Aspergillus_fumigatus	RefSeq	6	Host-filtered	0.0033666666666666667	RefSeq
+Aspergillus_fumigatus	RefSeq_T2T26	6	Correct species	0.9437666666666666	RefSeq+T2T26
+Aspergillus_fumigatus	RefSeq_T2T26	6	Wrong species	0.005783333333333333	RefSeq+T2T26
+Aspergillus_fumigatus	RefSeq_T2T26	6	Higher-rank unresolved	0.03916666666666667	RefSeq+T2T26
+Aspergillus_fumigatus	RefSeq_T2T26	6	Unclassified	0.007916666666666667	RefSeq+T2T26
+Aspergillus_fumigatus	RefSeq_T2T26	6	Host-filtered	0.0033666666666666667	RefSeq+T2T26

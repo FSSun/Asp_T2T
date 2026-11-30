@@ -1,0 +1,13 @@
+sample_id	species_name	reference_accession	reference_contigs_displayed	query_contigs_displayed	blocks_q90_l1000_ge10kb	blocks_drawn	ordering_anchor	reference_order	reference_orientation	reference_order_by_displayed_anchor	sector_layout	study_orientation	text_scale	reference_contigs_reversed_for_display	study_contigs_reversed_for_display
+16R08468_Le	Aspergillus lentulus	GCA_010724455.1	169	9	330	330	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	82	0
+19AA0161_Ja	Aspergillus japonicus	GCA_003184785.1	153	9	596	500	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	73	0
+19AA0610_Ac	Aspergillus aculeatinus	GCA_003184765.1	112	9	509	500	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	56	0
+19Z06518_CL	Aspergillus clavatus	GCA_000002715.1	21	9	316	316	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	10	0
+19Z08204_Ve	Aspergillus creber	GCA_021436935.1	118	9	492	492	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	48	0
+20Z14564_Sy	Aspergillus sydowii	GCA_001890705.1	49	10	371	371	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	21	0
+21R00137_Te	Aspergillus terreus	GCA_000149615.1	27	9	409	409	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	12	0
+21Z08631_Mo	Aspergillus montevidensis	GCA_020826735.1	9	9	385	385	reference	reverse	auto	FALSE	reference-study	anchor-aware	1.8	0	2
+21Z18711_Oc	Aspergillus ochraceus	GCA_004849945.1	13	9	865	500	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	6	0
+18Z12399_Ni	Aspergillus niger	GCA_000002855.2	19	9	714	500	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	11	0
+19AA0847_Ni	Aspergillus welwitschiae	GCA_003344945.1	156	10	519	500	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	38	0
+19AA0888_Tu	Aspergillus tubingensis	GCA_013340325.1	15	10	388	388	study	reverse	auto	FALSE	reference-study	anchor-aware	1.8	5	0

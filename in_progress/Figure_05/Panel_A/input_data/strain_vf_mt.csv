@@ -1,0 +1,27 @@
+Node,BiosampleID,GeoLoc,Host,Source,Continent,organism_name,infraspecific_name,assembly_level,genome_rep,asm_submitter,reference,Species,DataSource,Source2,Sub.genus,Sections,Series
+17Z32715,NA,China,NA,clinical,Asia,17Z32715_Fe,NA,NA,NA,NA,NA,A.felis,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Fumigati,Viridinutantes
+16R08468,NA,China,NA,clinical,Asia,16R08468_Le,NA,NA,NA,NA,NA,A.lentulus,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+19AA0679,NA,China,NA,clinical,Asia,19AA0679_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+14Z02321,NA,China,NA,clinical,Asia,14Z02321_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+21Z11876,NA,China,NA,clinical,Asia,21Z11876_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+22Z14730,NA,China,NA,clinical,Asia,22Z14730_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+21Z01953,NA,China,NA,clinical,Asia,21Z01953_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Central,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+19AA0382,NA,China,NA,clinical,Asia,19AA0382_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Peripheral blood,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+19AA0653,NA,China,NA,clinical,Asia,19AA0653_Fu,NA,NA,NA,NA,NA,A.fumigatus,CurrentProject,Ear canal,Aspergillus subgen. Fumigati,Fumigati,Fumigati
+19Z10672,NA,China,NA,clinical,Asia,19Z10672_Fl,NA,NA,NA,NA,NA,A.flavus,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Flavi,Flavi
+19AA0693,NA,China,NA,clinical,Asia,19AA0693_Fl,NA,NA,NA,NA,NA,A.flavus,CurrentProject,Ear canal,Aspergillus subgen. Circumdati,Flavi,Flavi
+19AA0419,NA,China,NA,clinical,Asia,19AA0419_Fl,NA,NA,NA,NA,NA,A.flavus,CurrentProject,Central,Aspergillus subgen. Circumdati,Flavi,Flavi
+21R00137,NA,China,NA,clinical,Asia,21R00137_Te,NA,NA,NA,NA,NA,A.terreus,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Terrei,Terrei
+18Z12399,NA,China,NA,clinical,Asia,18Z12399_Ni,NA,NA,NA,NA,NA,A.niger,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Nigri,Nigri
+19AA0327,NA,China,NA,clinical,Asia,19AA0327_Ni,NA,NA,NA,NA,NA,A.niger,CurrentProject,Ear canal,Aspergillus subgen. Circumdati,Nigri,Nigri
+19AA0854,NA,China,NA,clinical,Asia,19AA0854_Ni,NA,NA,NA,NA,NA,A.niger,CurrentProject,Ear canal,Aspergillus subgen. Circumdati,Nigri,Nigri
+19AA0847,NA,China,NA,clinical,Asia,19AA0847_We,NA,NA,NA,NA,NA,A.welwitschiae,CurrentProject,Abdominal cavity,Aspergillus subgen. Circumdati,Nigri,Nigri
+20Z22168,NA,China,NA,clinical,Asia,20Z22168_Tu,NA,NA,NA,NA,NA,A.tubingensis,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Nigri,Nigri
+19AA0888,NA,China,NA,clinical,Asia,19AA0888_Tu,NA,NA,NA,NA,NA,A.tubingensis,CurrentProject,Ear canal,Aspergillus subgen. Circumdati,Nigri,Nigri
+19AA0161,NA,China,NA,clinical,Asia,19AA0161_Ja,NA,NA,NA,NA,NA,A.japonicus,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Nigri,Japonici
+19AA0610,NA,China,NA,clinical,Asia,19AA0610_Ac,NA,NA,NA,NA,NA,A.aculeatinus,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Nigri,Japonici
+19Z06518,NA,China,NA,clinical,Asia,19Z06518_CL,NA,NA,NA,NA,NA,A.clavatus,CurrentProject,Respiratory tract,Aspergillus subgen. Fumigati,Clavati,Clavati
+20Z14564,NA,China,NA,clinical,Asia,20Z14564_Sy,NA,NA,NA,NA,NA,A.sydowii,CurrentProject,Ear canal,Aspergillus subgen. Nidulantes,Nidulantes,Versicolores
+19Z08204,NA,China,NA,clinical,Asia,19Z08204_Cr,NA,NA,NA,NA,NA,A.creber,CurrentProject,Respiratory tract,Aspergillus subgen. Nidulantes,Nidulantes,Versicolores
+21Z18711,NA,China,NA,clinical,Asia,21Z18711_Oc,NA,NA,NA,NA,NA,A.ochraceus,CurrentProject,Respiratory tract,Aspergillus subgen. Circumdati,Circumdati,Circumdati
+21Z08631,NA,China,NA,clinical,Asia,21Z08631_Mo,NA,NA,NA,NA,NA,A.montevidensis,CurrentProject,Respiratory tract,Aspergillus subgen. Aspergillus,Aspergillus,Chevalierorum

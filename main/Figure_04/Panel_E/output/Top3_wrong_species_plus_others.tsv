@@ -1,0 +1,9 @@
+predicted	reads	pct	database	rank	target_species
+Aspergillus novofumigatus	4314	1.3072727272727274	RefSeq-only	1	Aspergillus lentulus
+Aspergillus fischeri	3254	0.9860606060606061	RefSeq-only	2	Aspergillus lentulus
+Aspergillus viridinutans	1529	0.4633333333333333	RefSeq-only	3	Aspergillus lentulus
+Others	4749	1.4390909090909092	RefSeq-only	4	Aspergillus lentulus
+Aspergillus novofumigatus	1636	0.49575757575757573	RefSeq+T2T26	1	Aspergillus lentulus
+Aspergillus fischeri	1186	0.3593939393939394	RefSeq+T2T26	2	Aspergillus lentulus
+Aspergillus fumigatus	1042	0.31575757575757574	RefSeq+T2T26	3	Aspergillus lentulus
+Others	3034	0.9193939393939394	RefSeq+T2T26	4	Aspergillus lentulus

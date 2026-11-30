@@ -1,0 +1,8 @@
+source_dir	input_data
+out_dir	output
+n_genomes	26
+data_mode	audited existing Figure 2 source tables; no recalculation or resampling
+layout_mode	text_enlarged; plotting areas compressed with larger typography
+panel_tags	F,G,H,I; exported panel = G
+panel_d_note	private families omitted from heatmap to match the original reference layout
+R_version	R version 4.4.2 (2024-10-31)
