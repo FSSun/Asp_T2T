@@ -17,9 +17,11 @@ from outputs regenerated using the staged scripts.
 
 ## Provenance and checks
 
-- A now uses the verified contig-level Table S4 values for contig N50 and total
-  contig count. All four metric panels were rerun; gene-count sample sizes are
-  NCBI 10 and study 12 because two reference counts are unavailable.
+- A now compares species-matched NCBI/reference values as pairs. The latest
+  renderer uses verified Table S4 contig N50 and contig counts, an exact
+  two-sided sign-flip test of paired mean differences, and Holm correction
+  across all four metrics. The gene-count test uses 10 complete pairs because
+  two NCBI reference counts are unavailable; those missing values remain NA.
 - A, C and D were originally rendered together by
   `shared_code/source_reformat_figure2_panels_20260914.R`. That file is kept
   for provenance only; use the panel-specific renderers in each panel folder.
@@ -32,5 +34,9 @@ from outputs regenerated using the staged scripts.
 - Plot-level input tables are included. Large raw assemblies and full public
   GFF annotations are not duplicated; accession and source details are
   documented in the panel input tables/READMEs.
-- Statistical tests and plotting definitions in the panel scripts follow the
-  archived source workflow; the scripts do not reinterpret the analyses.
+- Figure 3A's original unpaired Welch-test renderer is retained for
+  provenance; its current paired statistics and rendering are defined in
+  `Panel_A/code/current_paired/` and generated from the packaged pair-level
+  input table.
+- The other panel-specific statistical tests and plotting definitions follow
+  their documented analysis workflows.

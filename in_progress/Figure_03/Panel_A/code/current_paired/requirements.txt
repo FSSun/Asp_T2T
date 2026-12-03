@@ -1,0 +1,6 @@
+R (tested with 4.4.2)
+readr (tested with 2.2.0)
+dplyr (tested with 1.2.0)
+tidyr (tested with 1.3.2)
+ggplot2 (tested with 4.0.2)
+svglite (tested with 2.2.2)

@@ -1,0 +1,5 @@
+metric	n	mean_difference	median_difference	n_increased	n_decreased	raw_p	y_pos	holm_p	label
+Genome size	12	0.7269999999999994	0.46999999999999886	9	3	0.09130859375	40.08	0.1826171875	Holm P = 0.183
+Contig N50 (Mb)	12	3.53575	4.0315	11	1	9.765625e-4	6.079	0.00390625	Holm P = 0.00391
+Number of contigs	12	-359	-284	0	11	9.765625e-4	1181	0.00390625	Holm P = 0.00391
+Number of genes	10	60.30000000000002	233.5	5	5	0.908203125	13952	0.908203125	Holm P = 0.908

@@ -1,0 +1,49 @@
+sample_id	metric	NCBI	This_study	reference_accession	species	difference
+16R08468_Le	Genome size	30.229	30.768	GCA_010724455.1	Aspergillus lentulus	0.5390000000000015
+18Z12399_Ni	Genome size	33.976	36.38	GCA_000002855.2	Aspergillus niger	2.4040000000000035
+19AA0161_Ja	Genome size	36.1	40.08	GCA_003184785.1	Aspergillus japonicus	3.979999999999997
+19AA0610_Ac	Genome size	36.472	36.873	GCA_003184765.1	Aspergillus aculeatinus	0.40099999999999625
+19AA0847_Ni	Genome size	37.512	36.236	GCA_003344945.1	Aspergillus welwitschiae	-1.2760000000000034
+19AA0888_Tu	Genome size	35.047	36.186	GCA_013340325.1	Aspergillus tubingensis	1.139000000000003
+19Z06518_CL	Genome size	27.859	27.882	GCA_000002715.1	Aspergillus clavatus	0.022999999999999687
+19Z08204_Ve	Genome size	34.898	34.445	GCA_021436935.1	Aspergillus creber	-0.45300000000000296
+20Z14564_Sy	Genome size	34.381	35.195	GCA_001890705.1	Aspergillus sydowii	0.8140000000000001
+21R00137_Te	Genome size	29.331	30.669	GCA_000149615.1	Aspergillus terreus	1.338000000000001
+21Z08631_Mo	Genome size	26.622	26.829	GCA_020826735.1	Aspergillus montevidensis	0.20700000000000074
+21Z18711_Oc	Genome size	37.017	36.625	GCA_004849945.1	Aspergillus ochraceus	-0.392000000000003
+16R08468_Le	Contig N50 (Mb)	0.247	4.344	GCA_010724455.1	Aspergillus lentulus	4.097
+18Z12399_Ni	Contig N50 (Mb)	0.114	4.218	GCA_000002855.2	Aspergillus niger	4.104
+19AA0161_Ja	Contig N50 (Mb)	0.226	6.079	GCA_003184785.1	Aspergillus japonicus	5.853
+19AA0610_Ac	Contig N50 (Mb)	0.201	4.771	GCA_003184765.1	Aspergillus aculeatinus	4.57
+19AA0847_Ni	Contig N50 (Mb)	0.366	4.448	GCA_003344945.1	Aspergillus welwitschiae	4.082000000000001
+19AA0888_Tu	Contig N50 (Mb)	3.154	4.516	GCA_013340325.1	Aspergillus tubingensis	1.362
+19Z06518_CL	Contig N50 (Mb)	0.75	3.905	GCA_000002715.1	Aspergillus clavatus	3.155
+19Z08204_Ve	Contig N50 (Mb)	0.711	4.245	GCA_021436935.1	Aspergillus creber	3.5340000000000003
+20Z14564_Sy	Contig N50 (Mb)	0.124	4.425	GCA_001890705.1	Aspergillus sydowii	4.301
+21R00137_Te	Contig N50 (Mb)	0.224	4.205	GCA_000149615.1	Aspergillus terreus	3.981
+21Z08631_Mo	Contig N50 (Mb)	3.88	3.65	GCA_020826735.1	Aspergillus montevidensis	-0.22999999999999998
+21Z18711_Oc	Contig N50 (Mb)	1.343	4.963	GCA_004849945.1	Aspergillus ochraceus	3.62
+16R08468_Le	Number of contigs	799	9	GCA_010724455.1	Aspergillus lentulus	-790
+18Z12399_Ni	Number of contigs	469	9	GCA_000002855.2	Aspergillus niger	-460
+19AA0161_Ja	Number of contigs	319	9	GCA_003184785.1	Aspergillus japonicus	-310
+19AA0610_Ac	Number of contigs	325	9	GCA_003184765.1	Aspergillus aculeatinus	-316
+19AA0847_Ni	Number of contigs	514	10	GCA_003344945.1	Aspergillus welwitschiae	-504
+19AA0888_Tu	Number of contigs	16	10	GCA_013340325.1	Aspergillus tubingensis	-6
+19Z06518_CL	Number of contigs	231	9	GCA_000002715.1	Aspergillus clavatus	-222
+19Z08204_Ve	Number of contigs	234	9	GCA_021436935.1	Aspergillus creber	-225
+20Z14564_Sy	Number of contigs	1181	10	GCA_001890705.1	Aspergillus sydowii	-1171
+21R00137_Te	Number of contigs	267	9	GCA_000149615.1	Aspergillus terreus	-258
+21Z08631_Mo	Number of contigs	9	9	GCA_020826735.1	Aspergillus montevidensis	0
+21Z18711_Oc	Number of contigs	55	9	GCA_004849945.1	Aspergillus ochraceus	-46
+16R08468_Le	Number of genes	10405	10316	GCA_010724455.1	Aspergillus lentulus	-89
+18Z12399_Ni	Number of genes	10422	11253	GCA_000002855.2	Aspergillus niger	831
+19AA0161_Ja	Number of genes	11147	11794	GCA_003184785.1	Aspergillus japonicus	647
+19AA0610_Ac	Number of genes	12351	11765	GCA_003184765.1	Aspergillus aculeatinus	-586
+19AA0847_Ni	Number of genes	13952	11205	GCA_003344945.1	Aspergillus welwitschiae	-2747
+19AA0888_Tu	Number of genes	10650	11160	GCA_013340325.1	Aspergillus tubingensis	510
+19Z06518_CL	Number of genes	8806	8763	GCA_000002715.1	Aspergillus clavatus	-43
+19Z08204_Ve	Number of genes	NA	12440	GCA_021436935.1	Aspergillus creber	NA
+20Z14564_Sy	Number of genes	12521	13800	GCA_001890705.1	Aspergillus sydowii	1279
+21R00137_Te	Number of genes	10722	10654	GCA_000149615.1	Aspergillus terreus	-68
+21Z08631_Mo	Number of genes	NA	8647	GCA_020826735.1	Aspergillus montevidensis	NA
+21Z18711_Oc	Number of genes	11348	12217	GCA_004849945.1	Aspergillus ochraceus	869
