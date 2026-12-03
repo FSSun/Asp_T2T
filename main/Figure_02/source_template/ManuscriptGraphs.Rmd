@@ -1,0 +1,1300 @@
+---
+title: "Untitled"
+output: html_document
+date: "2024-02-07"
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse)
+library(here)
+```
+
+## Data Preparation
+```{r}
+# read in strain metadata
+strain_all <- readRDS(file = here("Data/StrainAllMetadata.rds"))
+# utility functions
+#source(here("utilities.R"))
+source(here("Assets/HelperFunctions.R"))
+```
+
+### legend and color definitions
+```{r}
+source3_color = c("#03396c", "#1f930f","#e41a1c")
+names(source3_color) = c( "unknown", "env", "clinical")
+source2_color = c('#377eb8','#fdb462','#a65628', '#fb8072', '#6a3d9a')
+names(source2_color) = c("Respiratory tract", "Ear canal", "Abdominal cavity", "Central", "Peripheral blood")
+source2_shape = c(11, 25, 4, 26, 29)
+
+names(source2_shape)= c("Respiratory tract", "Ear canal", "Abdominal cavity", "Central", "Peripheral blood")
+
+continent_color = c("#525252", "#003f5c", "#444e86", "#955196", "#dd5182", "#ff6e54", "#ffa600")
+names(continent_color) <- c("unknown", "Oceania", "NorthAmerica", "LatinAmerica", "Europe","Asia", "Africa")
+
+
+ref_chr <- read.table(here("Data/Ref_chr.txt"), header = T, sep = "\t")
+
+```
+
+## Assemblers Comparisons
+This is for supplementary table S3 and S4
+```{r}
+# read in raw data that is used for table S3
+dat <- read.table(file = here::here("Data/InitialThreeAssemblerStats.txt"), 
+                  sep = "\t", header = T, quote = "", na.strings = "")
+
+dat_proc <- dat %>% select(Assembler, SampleID = Sample.ID, Contigs, 
+                           LargestContig = Largest.contig, TotalLength = Total.length,
+                           N50, L50, L90, GC = GC....) %>%
+  mutate(StrainID = gsub("_\\w+$", "", SampleID))
+
+plot_ass_comp <- function(dat_proc, col){
+  ggplot(dat_proc, aes(x = StrainID, y = .data[[col]], fill = Assembler)) +
+    geom_bar(stat = "identity", position="dodge")
+}
+proc_t_test <- function(t_out){
+  grps = t_out$data.name %>% str_split(., pattern = " and ", simplify = T) %>%
+    as.vector() %>% gsub("dat_$", "", ., fixed = T) %>%
+    paste(collapse = "v")
+  col_header = column_names <- c(
+    paste("MeanDiff", grps, sep = "_"),
+    paste("p", grps, sep = "_"),
+    paste("ConfInt", grps, sep = "_")
+  )
+  df_out <- data.frame(
+    matrix(ncol = length(column_names), nrow = 0),
+    stringsAsFactors = FALSE
+  )
+  colnames(df_out) <- col_header
+  df_out[1, ] <- c(t_out$estimate, t_out$p.value, t_out$conf.int %>% paste(collapse = ", "))
+  return(df_out)
+}
+ass_comp_ttest <- function(dat_proc, col){
+  dat_ <- dat_proc %>% select(StrainID, Assembler, {{ col }}) %>%
+    pivot_wider(id_cols = StrainID, names_from  = Assembler, values_from = {{ col }})
+  ttest1 <- t.test(x = dat_$Flye, y = dat_$Hicanu, paired = T)
+  ttest2 <- t.test(x = dat_$Flye, y = dat_$Hifiasm, paired = T)
+  df_out1 <- proc_t_test(ttest1)
+  df_out2 <- proc_t_test(ttest2)
+  df_out <- cbind(df_out1, df_out2) %>%
+    mutate(Var = col)
+  return(df_out)
+}
+plot_ass_comp(dat_proc, "Contigs")
+plot_ass_comp(dat_proc, "LargestContig")
+plot_ass_comp(dat_proc, "TotalLength")
+plot_ass_comp(dat_proc, "N50")
+plot_ass_comp(dat_proc, "L50")
+plot_ass_comp(dat_proc, "L90")
+plot_ass_comp(dat_proc, "GC")
+
+ass_stats = c("Contigs", "LargestContig", "TotalLength", "N50", "L50", "L90", "GC")
+ass_ttest = list()
+for (ass in ass_stats){
+  ass_ttest[[ass]] = ass_comp_ttest(dat_proc, ass)
+}
+ass_ttest_tbl <- data.table::rbindlist(ass_ttest)
+write.table(ass_ttest_tbl, here("Results/3AssemblerCompStats.txt"), sep = "\t",
+            row.names = F, quote = F)
+dat_proc %>% group_by(Assembler) %>% summarise(across(Contigs:GC, ~mean(.x)))
+```
+
+
+## Final assembly evaluation summary graph
+### panel a tree
+```{r}
+library(ggtree)
+library(ggtreeExtra)
+library(treeio)
+library(ggstar)
+library(patchwork)
+```
+
+```{r}
+path = "Data"
+tree <- read.tree(here(path, "SpeciesTree_rooted_node_labels.txt"))
+tree$tip.label <- gsub("\\.proteins$", "", tree$tip.label)
+tree$tip.label <- gsub("_\\w\\w_flye", "", tree$tip.label)
+
+to_drop <- tree$tip.label[grepl("Aspergillus", tree$tip.label)]
+tree_proj <- drop.tip(tree, to_drop)
+
+strain_all <- readRDS(file = here("Data/StrainAllMetadata.rds"))
+
+df_tree <- strain_all %>% filter(Node %in% tree_proj$tip.label) %>% 
+  mutate(Splab = ifelse(DataSource == "CurrentProject", paste(Node, Species, sep = ":"), 
+                        ifelse(row_number() %% cc == 0, Species, NA)),
+         StrainID = Node)
+p <- ggtree(tree_proj, branch.length = 'none', size = 0.2) %<+% df_tree
+p1 <- p + geom_star(aes(subset = isTip, fill = Source2, starshape = Source2), size = 2) +
+  geom_tiplab(aes(label = Splab), offset = 0.5, size = 8/.pt) +
+  scale_fill_manual(values = source2_color) +
+  scale_starshape_manual(values = source2_shape) +
+  theme(legend.title = element_text(color = "black", size = 9),
+        legend.text = element_text(color = "black", size = 8),
+        legend.position = "bottom")+
+  scale_x_continuous(limits = c(0,18)) +
+  labs(starshape = "IsolationSite", fill = "IsolationSite")
+p1
+```
+
+### panel b T2T status
+```{r}
+telo_raw_data <- read.table(here("Data/all_strain_telomeric_repeat_adjusted.txt"), 
+                            header = T, sep = "\t", na.strings = "")   # 对于未连接的染色体，手动处理contig的window
+## 根据p1，调整facet的顺序
+strainID_levels = p1$data %>% filter(isTip) %>% select(label, y) %>% 
+  arrange(desc(y)) %>% pull(label)
+  
+my_data <- telo_raw_data %>% 
+  select(species, strainID, chr_num, adjusted_window, for_telomeric_repeat,
+         adjusted_forward_repeat_number, adjusted_reverse_repeat_number, tips) %>%
+  mutate(strainID = gsub("_.+$", "", strainID), species = gsub(" ", "", species),        
+         Chr = paste0("Chr", chr_num), position = adjusted_window / 1000000,
+         depth = (adjusted_forward_repeat_number +
+                    adjusted_reverse_repeat_number) * length(for_telomeric_repeat)/1000000,
+         logdepth = log(depth + 1))
+my_data$Chr = factor(my_data$Chr, 
+                     levels = c('Chr1','Chr2','Chr3','Chr4','Chr5','Chr6','Chr7','Chr8'))
+my_data$strainID = factor(my_data$strainID, levels = strainID_levels)
+
+p2 = ggplot(data=my_data, aes(x = position, y = depth)) +
+  geom_line(linewidth = 0.5, color = "darkblue") +
+  #scale_y_continuous(expand = c(0,0.15)) +
+  geom_point(data = my_data %>% filter(!is.na(tips)),
+             aes(x = position, y = 0.2, fill = tips),
+             size = 2, shape = 25) +
+  facet_grid(strainID ~ Chr, scales = "free", space = "free_x") +
+  scale_y_continuous(breaks = 0.5) +
+  scale_fill_manual(values = c("Gap" = "green", "Telomere missing" = "purple")) +
+  theme_bw(base_size = 9) +
+  theme(panel.spacing.x = unit(0, "cm"),
+        panel.spacing.y = unit(0.1, "cm"),
+        panel.grid = element_blank(),
+        panel.background = element_blank(),
+        panel.border = element_rect(linetype = "dashed", linewidth = 0.05),
+        axis.line.y = element_line(linewidth = 0.2),
+        strip.text.y = element_blank(), 
+        strip.text.x = element_text(size = 9, 
+                                    margin = margin(t=1, r=0, b=1, l=0)),
+        legend.position = "bottom") +
+  labs(x = "Position on Chromosome (mb)", y = "Total number of telomere sequences (mb)", fill = "")
+p1 + p2
+```
+### panel c MT
+```{r}
+paths = "Data"
+mt_meta <- read.table(here(paths, "MT_identification.txt"), sep = "\t", header = T, na.strings = "", quote = "")
+mt_plt <- mt_meta %>% 
+  mutate(r0 = (Size - min(Size))/(max(Size) - min(Size)) * 0.4 + 0.4, 
+         r = r0 + 0.2,
+         StrainID = gsub("_\\w+$", "", Strain))
+mt_plt$StrainID <- factor(mt_plt$StrainID, levels = strainID_levels)
+mt_label = setNames(as.character(mt_plt$Size), mt_plt$StrainID)
+p_mt = ggplot(data = mt_plt) + 
+  geom_arc_bar(aes(x0 = 0, y0 = 0, r0 = r0, r = r, fill = circ, amount = Size),
+               stat = "pie", color = NA) + 
+  #geom_text(aes(x = 0, y = 0, label = Size), size = 7/.pt) +
+  labs(fill = "Circular Mitochondria") +
+  scale_fill_manual(values = c("N" = "#F39200FF", "Y" = "#007B3DFF")) +
+  facet_grid(StrainID ~ ., labeller = as_labeller(mt_label)) + 
+  theme_light(base_size = 9) +  theme_no_axes() +
+  theme(aspect.ratio = 1,
+        panel.grid = element_blank(),
+        panel.background = element_blank(), 
+        panel.border = element_rect(linetype = "dashed", linewidth = 0.05),
+        strip.text = element_blank(),
+        strip.text.y = element_text(angle = 0, size = 8),
+        strip.background = element_blank(),
+        legend.key.size = unit(8, "pt"),
+        legend.position = "bottom")
+
+p_mt
+```
+### panel d assembly stats
+```{r}
+assembly_stats <- read.table("Data/T2TAssemblyStats.txt", sep = "\t",
+                             header = T, quote = "", na.strings = "")
+assembly_stats$StrainID <- factor(assembly_stats$StrainID, levels = strainID_levels)
+
+plot_assembly_stats = function(dat, var, low_col, high_col){
+  facet_label = setNames(as.character(dat[[var]]), dat$StrainID)
+  p = ggplot(dat, aes(x = 1, y = 1)) + 
+    geom_point(aes(size = .data[[var]], fill = .data[[var]]), shape = 21, show.legend = F) + 
+    #geom_text(aes(label = .data[[var]]), nudge_x = 0.2, hjust = 0, size = 7/.pt) +
+    theme_bw() + theme(axis.title.y = element_blank(),
+                       axis.text = element_blank(),
+                       axis.ticks = element_blank(),
+                       strip.text.y = element_text(angle = 0, size = 8),
+                       strip.background = element_blank(),
+                       panel.grid = element_blank(),
+                       panel.border = element_blank()) +
+    scale_size_continuous(range = c(2, 6)) +
+    scale_fill_gradient(low = low_col,  high = high_col,  space = "Lab",
+                        na.value = "grey50", guide = "colourbar", 
+                        aesthetics = "fill") +
+    labs(x = var) + facet_grid(StrainID~., labeller = as_labeller(facet_label))
+  show(p)
+  return(p)
+}
+p_busco = assembly_stats %>% select(StrainID, Busco.fungi_odb10) %>%
+  plot_assembly_stats(., "Busco.fungi_odb10", "#3f007d", "#dadaeb")
+
+p6 <- assembly_stats %>% select(StrainID, TotalLength) %>% 
+  mutate(GenomeSize = round(TotalLength/1000000, 2)) %>%
+  plot_assembly_stats(., "GenomeSize", "#08306b", "#c6dbef")
+
+p7 <- assembly_stats %>% select(StrainID, N50) %>% 
+  mutate(N50 = round(N50/1000000, 2)) %>%
+  plot_assembly_stats(., "N50", "#7f2704", "#fdd0a2")
+```
+### panel e functional annotation
+```{r}
+paths = list.files(here("Data/annotate_sum_20240307/"), pattern = "*.no.seq.txt",
+                   full.names = T)
+anno_sums = parallel::mclapply(paths, function(x){anno_sum(x)}, mc.cores = 4)
+anno_sum_tbl <- data.table::rbindlist(anno_sums)
+
+anno_sum_tbl_plt <- anno_sum_tbl %>% 
+  pivot_wider(id_cols = StrainID, names_from = c(Feature, Flag_anno), 
+              values_from = N) %>%
+  mutate(StrainID.old = StrainID, StrainID = gsub("_\\w+$", "", StrainID),
+         TotalPredicedProtein = mRNA_0 + mRNA_1) %>%
+  rename(AnnotatedProtein = mRNA_1, TotalPredictedtRNA = tRNA_0)
+anno_sum_tbl_plt$StrainID <- factor(anno_sum_tbl_plt$StrainID, levels = strainID_levels)
+
+p8 <- plot_assembly_stats(anno_sum_tbl_plt, "TotalPredicedProtein", "#a50f15", "#fcbba1")
+p9 <- plot_assembly_stats(anno_sum_tbl_plt, "AnnotatedProtein", "#006d2c", "#c7e9c0")
+p10 <- plot_assembly_stats(anno_sum_tbl_plt, "TotalPredictedtRNA", "#252525", "#d9d9d9")
+
+p_all = p1 + p2 + p_mt + p_busco + p6 + p7 + p8 + p9 + p10 + 
+  plot_layout(nrow = 1, width = c(1.5, 1.2, rep(0.2, 7)))
+ggsave(here("Results/StrainCompositeAssemblyPred.pdf"), width = 15, height = 7)
+```
+## Pangenome trees
+```{r}
+library(ggtree)
+library(ggtreeExtra)
+library(tidytree)
+library(ggnewscale)
+library(ggstar)
+library(ggsci)
+
+Aspergillus = read.table(here("Data/Aspergillus_taxonomy_Feb282024.txt"), sep = "\t",
+                         quote = "", na.strings = "", header = T)
+path = "Data"
+## tree
+tree <- read.tree(here(path, "SpeciesTree_rooted_node_labels.txt"))
+tree$tip.label <- gsub("\\.proteins$", "", tree$tip.label)
+tree$tip.label <- gsub("_\\w\\w_flye", "", tree$tip.label)
+tree$tip.label <- gsub("^Asper.+__", "", tree$tip.label)
+
+## strain metadata
+strain_all <- readRDS(here("Data/StrainAllMetadata.rds"))
+strain_all$Species <- gsub("^A. ", "A.", strain_all$Species)
+strain_all$Species[strain_all$Species=="A.costaricaensis"] = "A.costaricensis"
+strain_all_tax <- left_join(strain_all, Aspergillus, by = c("Species"))
+```
+### All strains 1209
+```{r}
+tree_dat <- as.treedata(tree) %>% as_tibble()
+tree_dat$branch.length = tree_dat$branch.length ^ 0.25
+tree_corrected <- as.phylo(tree_dat)
+
+
+df_tree <- strain_all_tax %>%
+  mutate(GeoLoc2 = ifelse(GeoLoc=="China", "China", Continent),
+         Source3 = case_when(Source=="clinical" ~ "clinical",
+                             Source=="bodysite" ~ "clinical",
+                             Source=="unknown" ~ "unknown",
+                             T ~ "env")) %>%
+  select(Node, everything()) %>%
+  filter(Node %in% tree_corrected$tip.label)
+
+## Color settings --------##
+source_color = c("#03396c", "#1f930f","#e41a1c")
+names(source_color) = c( "unknown", "env", "clinical")
+
+p = ggtree(tree_corrected, layout = "circular", size = 0.2)
+p1 = p  %<+% df_tree + theme_tree() + aes(color = Source3) + 
+  scale_color_manual(breaks = c("clinical", "env", "unknown"), 
+                     values = source_color, name = "Source")
+p1$data <- p1$data %>% group_by(Sections) %>% mutate(Sections_collapse = ifelse(n()>10, Sections, "UnCommonSections")) %>% ungroup() %>% mutate(DataSource = ifelse(DataSource=="Public", NA, DataSource))
+
+Sec_col = c('#e41a1c','#377eb8','#4daf4a','#984ea3','#ff7f00','#a65628','#f781bf', '#ffff33')
+names(Sec_col) = c("Fumigati", "Nigri", "Circumdati", "Nidulantes", "Flavi", "Terrei",  "UnCommonSections", "Aspergillus")
+
+tt = assign_metadata_internal2(p1$data, "Sections")
+tt2 = tt %>% filter(!isTip)  %>% mutate(Label = assess_purity(Sections))
+tt3 = separate(tt2, Label, into = c("Sections2", "Count", "Purity"), sep = ":", remove = F) %>%
+  mutate(Purity = as.numeric(Purity), Count = as.numeric(Count)) %>% 
+  filter(Purity>0.8) %>% filter(!parent %in% node, Count >=9)
+
+p1 + new_scale_colour() + 
+  geom_cladelab(data = tt3, 
+                mapping = aes(node = node, label = Label, color = Sections2), 
+                offset=1.5, offset.text = 2) +
+  geom_tiplab2(aes(subset = (DataSource=="CurrentProject"), label = Species), 
+               align = T, linesize = 0.01, size = 8/.pt, 
+               nudge_x = 2, linetype = 73, color = "deepskyblue4") +
+  geom_tippoint(aes(subset = (DataSource=="CurrentProject")), shape = 21, size = 0.5)
+
+ggsave(filename = here("Results/Pangenome_circular_legend.pdf"), 
+       width = 9, height = 9, useDingbats = F)
+```
+
+### Separate sections Ngri, Fumigati, Flavi
+```{r}
+df_tree <- strain_all_tax %>%
+  mutate(GeoLoc2 = ifelse(GeoLoc=="China", "China", Continent),
+         Source3 = case_when(Source=="clinical" ~ "clinical",
+                             Source=="bodysite" ~ "clinical",
+                             Source=="unknown" ~ "unknown",
+                             T ~ "env"),
+         Source3 = factor(Source3),
+         Continent = factor(Continent),
+         Source2 = factor(Source2)) %>%
+  select(Node, everything()) 
+
+
+
+plot_phylo <- function(tree, df, section_title){
+  df_ <- df %>% filter(Node %in% tree$tip.label)
+  # barebone tree with data
+  p <- ggtree(tree, layout = "circular", branch.length = "none", size = 0.6) %<+% df_
+  
+  rangex = max(p$data$x) - min(p$data$x)
+  grp_series = p$data %>% filter(isTip) %>% split(., .$Series, drop = T) %>% 
+    lapply(., function(x)pull(x, node))
+  # adding color of Series
+  p1 = groupOTU(p, grp_series, "Series") + aes(color = Series) +
+    scale_color_d3(breaks = unique(df_$Series), name = "Series\n(Branch color)")
+  p1
+  
+  # add Body site for current project
+  p2 = p1 + geom_fruit(geom = geom_star,
+                       mapping = aes(x = 1, y = Node, starshape = Source2, fill = Source2),
+                       size = 1, pwidth = 0.02, offset = 0.03,
+                       grid.params = list(linetype = 3, size = 0.4)) +
+    scale_starshape_manual(values = source2_shape, drop = F) +
+    scale_fill_manual(values = source2_color, drop = F) +
+    labs(fill = "Sampling Site", starshape = "Sampling Site")
+  p2 
+  p3 = p2 + geom_tiplab(aes(subset = (DataSource=="CurrentProject"), label = label), 
+                         size = 4/.pt, color = "deepskyblue4", offset = 0.09 * rangex)
+  p3  
+  p4 = p3 + new_scale_fill() +
+    geom_fruit(geom = geom_tile, mapping = aes(x = 1, y = Node, fill = Continent),
+               width = 0.1 * rangex, pwidth = 0.1, offset = 0.2,
+               grid.params = list(linetype = 3, size = 0.4)) +
+    scale_fill_manual(values = continent_color, 
+                      name = "Continent\n(Ring color)", drop = F)
+  p4  
+  p5 = p4 + new_scale_color() +
+    geom_tiplab(aes(label = GeoLoc, color = Source3), size = 4/.pt,
+                   linetype = 3, linesize = 0.2, offset = rangex * 0.45) +
+    scale_color_manual(values = source3_color, 
+                       name = "StrainOrigin\n(Country name color)", drop = F)
+  p5
+  p6 <- p5 + labs(subtitle = section) + theme(legend.text = element_text(size = 7),
+                                        legend.title = element_text(size = 9))
+  p6
+  return(p6)
+}
+df_nigri = df_tree %>% filter(Sections == "Nigri")
+to_drop = tree$tip.label[!tree$tip.label %in% df_nigri$Node]
+tree_fil = drop.tip(tree, to_drop)
+section = "Section Nigri"
+p_nigri = plot_phylo(tree_fil, df_nigri, section)
+ggsave(plot = p_nigri, filename = here("Results/A.nigeri.cir.pdf"),
+       width = 6, height = 6, useDingbats = F)
+
+df_fumi = df_tree %>% filter(Sections == "Fumigati")
+to_drop = tree$tip.label[!tree$tip.label %in% df_fumi$Node]
+tree_fil = drop.tip(tree, to_drop)
+section = "Section Fumigatus"
+p_fumi = plot_phylo(tree_fil, df_fumi, section)
+ggsave(plot = p_fumi, filename = here("Results/A.fumi.cir.pdf"),
+       width = 7, height = 7, useDingbats = F)
+
+df_flavi = df_tree %>% filter(Sections == "Flavi")
+to_drop = tree$tip.label[!tree$tip.label %in% df_flavi$Node]
+tree_fil = drop.tip(tree, to_drop)
+section = "Section Flavi"
+p_flavi = plot_phylo(tree_fil, df_flavi, section)
+ggsave(plot = p_flavi, filename = here("Results/A.flavi.cir.pdf"),
+       width = 7, height = 7, useDingbats = F)
+
+```
+### Obtain orthologs that were used for creating gene trees
+```{r}
+path = "Data/"
+# it is important to add the argument na.strings = "" so that empty space is directly imported as NA
+N0 <- fix_N0_tsv(here(path, "N0.tsv"))
+
+og_for_tree <- readLines(here(path, "Orthogroups_for_concatenated_alignment.txt"))
+
+OG_fil <- N0 %>% filter(OG %in% og_for_tree) %>% select(-starts_with("GCA"))
+dat_out = data.frame(OG = character(), StrainID = character(), GeneID = character())
+for (gg in og_for_tree){
+  for (ss in colnames(OG_fil)[-c(1:3)]){
+    geneid = OG_fil[[ss]][OG_fil$OG==gg]
+    if (!is.na(geneid)){
+      dat_out = rbind(dat_out, data.frame(OG = gg, StrainID = ss, GeneID = geneid))
+      break
+    }
+  }
+}
+
+paths = lapply(unique(dat_out$StrainID), 
+       function(x){list.files(here("Data/annotate_sum_20240307"), pattern = x,
+                   full.names = T)})
+
+anno_rsl = parallel::mclapply(paths, function(x){read.table(x,
+                     header = T, sep = "\t", na.strings = "", quote = "")}, 
+                     mc.cores = 4)
+names(anno_rsl) = unique(dat_out$StrainID)
+anno_rsl_tbl <- data.table::rbindlist(anno_rsl, idcol = "StrainID")
+
+anno_rsl_final <- left_join(dat_out, OG_fil[, 1:2], by = "OG") %>%
+  left_join(., anno_rsl_tbl, by = c("StrainID" = "StrainID", "GeneID" = "TranscriptID"))
+
+write.table(anno_rsl_final, file = here("Results/Single_copy_orthologue_for_sp_tree.txt"),
+            sep = "\t", quote = F, row.names = F)
+```
+
+
+## Comparative genomics
+### plot function
+```{r}
+get_stats_pan <- function(og_tbl_fil){
+  # This function is to get summarized pangenome stats for a cleaned ortholog table
+  #
+  # Arguments:
+  #   og_tbl_fil, 
+  nstrains <- nrow(og_tbl_fil)  # number of strains in the og table
+  og_ct <- lapply(og_tbl_fil[, -1], function(x){x[!is.na(x)] %>% length()}) %>% 
+    unlist()  # a named character vector, prevalence of each HOG in nstrains
+  og_pan <- og_ct[og_ct>0] %>% names() # HOG names in pangenome
+  og_core <- og_ct[og_ct==nstrains] %>% names() #HOG names as core genes aka in all species
+  og_softcore <- og_ct[og_ct>0.95*nstrains] %>% names() #HOG names as core genes aka in all species
+  og_accessory <- og_ct[og_ct>0 & og_ct<=0.95*nstrains] %>% names()
+  og_ss <- og_ct[og_ct==1]%>% names() #species-specific og, only in 1 species
+  
+  out <- list(pan = og_pan, core = og_core, softcore = og_softcore,
+              accessory = og_accessory, ss = og_ss)
+  return(out)                                             
+}
+plot_pangenome <- function(gene_tble, to_drop, sp, strain_all = strain_all){
+  ## this is to count the copy number of each HOG in each strain. Copy number is the total number of predicted genes for each HOG in each strain. Multiple copy genes is put in the same cell separating by commas, hence the `str_count(string = .x, pattern = ",") + 1`
+  ## og_tbl is the HOGxStrain table with each cell contain the copy number
+  og_tbl <- gene_tbl %>% 
+    mutate(across(-c(1:3), ~str_count(string = .x, pattern = ",") + 1)) %>%
+    select(-OG, -Gene.Tree.Parent.Clade) %>%
+    column_to_rownames(var = "HOG") %>% t() %>% as.data.frame()
+  og_tbl$StrainID <- rownames(og_tbl) %>% gsub(".proteins$", "", . ) %>%
+    gsub("^Aspergillus_\\w+__", "", .) %>% gsub("_flye$", "", .)
+  ## remove starting X from strainID
+  og_tbl$StrainID[grepl("^X", og_tbl$StrainID)] <- 
+    gsub("^X", "", x = og_tbl$StrainID[grepl("^X", og_tbl$StrainID)])
+  
+  ## remove problomatic strains
+  og_tbl_fil <- og_tbl %>% select(StrainID, everything()) %>% 
+    filter(!StrainID %in% to_drop)
+  ## metadata
+  og_tbl_mt <- og_tbl_fil %>% select(StrainID) %>% left_join(x =., y = strain_all,
+                                                             by = c("StrainID" = "Node"))
+  hog_all <- get_stats_pan(og_tbl_fil)
+  hog_all_stats <- lapply(hog_all, function(x){
+    data.frame(Count = length(x), Range = "All")}) %>%
+    data.table::rbindlist(idcol = "Type")
+  
+  hog_proj <- og_tbl_fil %>% filter(!grepl("^GC", StrainID))
+  hog_proj <- hog_proj[, !apply(hog_proj, 2, function(x){all(is.na(x))})]
+  hog_proj_stats <- lapply(hog_all, function(x){
+    data.frame(Count = sum(colnames(hog_proj) %in% x), Range = "Proj")})  %>%
+    data.table::rbindlist(idcol = "Type")
+  
+  hog_pub_cli <- og_tbl_fil %>% 
+    filter(StrainID %in% 
+             (og_tbl_mt %>% filter(DataSource == "Public", Source == "clinical"))$StrainID)
+  hog_pub_cli <- hog_pub_cli[, !apply(hog_pub_cli, 2,  function(x){all(is.na(x))})]
+  hog_pub_cli_stats <- lapply(hog_all, function(x){
+    data.frame(Count = sum(colnames(hog_pub_cli) %in% x), Range = "Public_clinical")})  %>%
+    data.table::rbindlist(idcol = "Type")
+  
+  hog_pub_env <- og_tbl_fil %>% 
+    filter(StrainID %in%
+             (og_tbl_mt %>% filter(DataSource == "Public", 
+                                   !Source %in% c("clinical", "unknown")))$StrainID)
+  hog_pub_env <- hog_pub_env[, !apply(hog_pub_env, 2,  function(x){all(is.na(x))})]
+  hog_pub_env_stats <- lapply(hog_all, function(x){
+    data.frame(Count = sum(colnames(hog_pub_env) %in% x), Range = "Public_environment")}) %>%
+    data.table::rbindlist(idcol = "Type")
+  
+  dat <- rbind(hog_all_stats, hog_proj_stats, hog_pub_cli_stats, hog_pub_env_stats) %>% 
+    group_by(Range) %>%
+    mutate(Count = as.numeric(Count), Prop = Count/Count[Type=="pan"]) %>% ungroup()
+  ll_legend <- c(paste0("All ", sp, " (n = ",nrow(og_tbl_mt), ")"),
+                 paste0("Current Project (n = ", nrow(hog_proj), ")"),
+                 paste0("Public clinical strains (n = ", nrow(hog_pub_cli), ")"),
+                 paste0("Public environmental strains (n = ", nrow(hog_pub_env), ")"))
+  names(ll_legend) <- c("All", "Proj", "Public_clinical", "Public_environment")
+  
+  
+  p <- dat %>% filter(Type %in% c("softcore", "core", "accessory")) %>%
+    mutate(Type = factor(Type, levels = c("core", "softcore", "accessory"))) %>% 
+    ggplot(.,
+         aes(x = Type, y = Prop, fill = Range)) +
+    geom_bar(stat = "identity", position = "dodge", color = "black") +
+    geom_text(aes(y = Prop + 0.05, label = Count), 
+              position =  position_dodge(width = 0.9), angle = 90, size = 8/.pt) +
+    theme_bw(base_size = 12) + theme(legend.position = "top",
+                                     legend.key.size = unit(8, "pt"),
+                                     axis.text = element_text(color = "black"),
+                                     legend.text = element_text(size = rel(0.6)), 
+                                     aspect.ratio = 1.2) +
+    scale_fill_manual(values = c("#BC3C29FF","#0072B5FF","#E18727FF","#20854EFF"), labels = ll_legend) + 
+    guides(fill = guide_legend(nrow=2, byrow=TRUE)) +
+    labs(x = "", y = "Proportions of HOGs/Total HOGs", fill = "")
+  return(list(p = p, og_tbl_mt = og_tbl_mt, hog_all = hog_all_stats))
+}
+
+subset_pangenome <- function(gene_tble, to_drop, sp, strain_all = strain_all){
+  ## this is to count the copy number of each HOG in each strain. Copy number is the total number of predicted genes for each HOG in each strain. Multiple copy genes is put in the same cell separating by commas, hence the `str_count(string = .x, pattern = ",") + 1`
+  ## og_tbl is the HOGxStrain table with each cell contain the copy number
+  og_tbl <- gene_tbl %>% 
+    mutate(across(-c(1:3), ~str_count(string = .x, pattern = ",") + 1)) %>%
+    select(-OG, -Gene.Tree.Parent.Clade) %>%
+    column_to_rownames(var = "HOG") %>% t() %>% as.data.frame()
+  og_tbl$StrainID <- rownames(og_tbl) %>% gsub(".proteins$", "", . ) %>%
+    gsub("^Aspergillus_\\w+__", "", .) %>% gsub("_flye$", "", .)
+  ## remove starting X from strainID
+  og_tbl$StrainID[grepl("^X", og_tbl$StrainID)] <- 
+    gsub("^X", "", x = og_tbl$StrainID[grepl("^X", og_tbl$StrainID)])
+  
+  ## remove problomatic strains
+  og_tbl_fil <- og_tbl %>% select(StrainID, everything()) %>% 
+    filter(!StrainID %in% to_drop)
+  ## metadata
+  og_tbl_mt <- og_tbl_fil %>% select(StrainID) %>% left_join(x = ., y = strain_all,
+                                                             by = c("StrainID" = "Node"))
+  ### public
+  og_tbl_pub <- og_tbl_mt %>% filter(DataSource == "Public", Source!="unknown")
+  
+  ncli <- sum(og_tbl_pub$Source == "clinical")
+  nncli <- nrow(og_tbl_pub) - ncli
+  n_to_sample <- round(0.9 * min(ncli, nncli), 0)
+  og_tbl_sample <- og_tbl_pub %>% mutate(Source3 = ifelse(Source=="clinical", Source, "environmental")) %>%
+    group_by(Source3) %>% slice_sample(n = n_to_sample, replace = F)
+  
+  hog_all_stats <- split(og_tbl_sample, og_tbl_sample$Source3) %>% 
+    lapply(., function(x){og_tbl_fil %>% filter(StrainID %in% x$StrainID) %>% 
+        get_stats_pan(.) %>% lapply(., function(y){data.frame(Count = length(y))}) %>%
+        data.table::rbindlist(idcol = "Type")}) %>%
+    data.table::rbindlist(idcol = "Source") %>%
+    group_by(Source) %>% mutate(Prop = Count / Count[Type=="pan"]) %>% ungroup()
+  return(hog_all_stats)
+}
+  
+```
+
+### Per species
+```{r}
+path = "../Orthofinder_ANiger/"
+## original gene table
+gene_tbl <- read.table(here(path, "Phylogenetic_Hierarchical_Orthogroups/N0.tsv"), 
+                            sep = "\t", header = T, na.strings = "")
+to_drop <- c("GCA_023973435.1", "19AA0610_Ac", "19AA0161_Ja", "19AA0888_Tu", "20Z22168_Tu")
+sp <- "A. niger"
+
+Aniger_res <- plot_pangenome(gene_tbl, to_drop = to_drop, sp = sp, strain_all = strain_all)
+Aniger_res$p
+
+#### A fumigatus
+path = "../Orthofinder_Afumigatus/"
+## original gene table
+gene_tbl <- read.table(here(path, "Phylogenetic_Hierarchical_Orthogroups/N0.tsv"), 
+                            sep = "\t", header = T, na.strings = "")
+to_drop <- c("GCA_003069565.1", "19Z10672_Fl", "17Z32715_Fe")
+sp <- "A. fumigatus"
+Afumi_res <- plot_pangenome(gene_tbl, to_drop = to_drop, sp = sp, strain_all = strain_all)
+subset_pangenome(gene_tbl, to_drop = to_drop, sp = sp, strain_all = strain_all)
+
+#### A. flavous
+path = "../Orthofinder_Afl/"
+## original gene table
+gene_tbl <- read.table(here(path, "Phylogenetic_Hierarchical_Orthogroups/N0.tsv"), 
+                            sep = "\t", header = T, na.strings = "")
+to_drop <- ""
+sp <- "A. flavus"
+Afla_res <- plot_pangenome(gene_tbl, to_drop = to_drop, sp = sp, strain_all = strain_all)
+subset_pangenome(gene_tbl, to_drop = to_drop, sp = sp, strain_all = strain_all)
+
+#### A. terreus
+path = "../Orthofinder_ATe/"
+## original gene table
+gene_tbl <- read.table(here(path, "Phylogenetic_Hierarchical_Orthogroups/N0.tsv"), 
+                            sep = "\t", header = T, na.strings = "")
+to_drop <- ""
+sp <- "A. Terrus"
+ATe_res <- plot_pangenome(gene_tbl, to_drop = to_drop, sp = sp, strain_all = strain_all)
+ATe_res$p
+```
+
+```{r}
+
+wrap_plots(Afumi_res$p + labs(subtitle = "A. fumigatus"), 
+           Afla_res$p + labs(subtitle = "A. flavus"),
+           Aniger_res$p + labs(subtitle = "A. niger"),
+           ATe_res$p + labs(subtitle = "A. terreus")) + 
+  plot_layout(axes = "collect") + plot_annotation(tag_levels = 'a') & 
+  theme(plot.tag = element_text(size = 12), plot.margin = margin(0,3,0,3, unit = "line"))
+ggsave(filename = here("Results/Pangenome_comp.pdf"), useDingbats = F, width = 10, height = 10)
+```
+
+```{r}
+
+type_col = c("#aaafb3","#669966", "#EFC002")
+names(type_col) =  c("Pan","Softcore","Core")
+plot_rare <- function(data){
+  data2 <- data %>% select(-c(Species.specific, Shell, Cloud, Accessory)) %>%
+    pivot_longer(cols = c("Core","Pan","Softcore"),names_to = "group",values_to = "value")
+  
+  data2$group <- as.factor(data2$group)
+  data2$value <- as.numeric(data2$value)
+  x_max = max(data2$Number.of.genomes)
+  x_step = round((x_max - 2)/5, 0)
+  p <- ggplot(data2, aes(x = Number.of.genomes, y = value, group = group, color = group)) +
+    stat_summary_bin(geom = "linerange", binwidth = 1, linewidth = 1, alpha = 0.4,
+                     fun.data = function(x){
+                       data.frame(y = median(x), ymin = min(x), ymax = max(x))}) +
+    stat_summary_bin(geom = "linerange", binwidth = 1,  linewidth = 1,
+                     fun.data = function(x){data.frame(y = median(x),
+                                                       ymin = quantile(x)[2],
+                                                       ymax = quantile(x)[4])}) +
+    annotate("text", x = Inf, y = Inf, hjust = 1.5, vjust = 3.5, label = "Pan genes", 
+             colour="grey20", size = 9/.pt) +
+    annotate("text", x = Inf, y = -Inf, hjust = 1.5, vjust = -3.5, label = "Core genes", 
+             colour= "orange", size = 9/.pt) +
+    annotate("text", x = Inf, y = -Inf, hjust = 1.5, vjust = -8.5, label = "Softcore genes", 
+             colour="darkgreen", size = 9/.pt) +
+    scale_x_continuous(breaks = seq(2.5, x_max + 0.5, x_step), labels = seq(2, x_max, x_step)) +
+    scale_color_manual(values = type_col) +
+    # scale_y_continuous(limit=c(20000,max(data$value)), breaks = seq(20000,max(data$value),10000))+
+    labs(x = "Number of genomes", y = "Number of genes", color = "")+
+    guides(color = "none") +
+    theme_bw(base_size = 12) +
+    theme(axis.title.x = element_text(vjust = -1, color = "black"),
+          axis.title.y = element_text(vjust = 2, color = "black"),
+          axis.text.x = element_text(angle = 30, vjust = 0.85, hjust = 0.75, color = "black"),
+          axis.text.y = element_text(color = "black"),
+          panel.border = element_rect(color = "black", size = 0.5, fill = NA),
+          panel.grid.major = element_blank(),   
+          panel.grid.minor = element_blank(), aspect.ratio = 0.8)
+  return(p)
+}
+#### A fumi ####
+data <- read.table(here("Assets/pangenome_rarefaction_boxplot/Asp_fu_num.txt"),
+                   sep = "\t", header = T, na.strings = "")
+Afumi_rare <- plot_rare(data) + labs(subtitle = "A. fumigatus")
+#### A flavus ####
+data <- read.table(here("Assets/pangenome_rarefaction_boxplot/Asp_fl_num.txt"), 
+                   sep = "\t", header = T, na.strings = "") 
+Afla_rare <- plot_rare(data) + labs(subtitle = "A. flavus")
+#### A niger ####
+data <- read.table(here("Assets/pangenome_rarefaction_boxplot/Asp_ni_num.txt"), 
+                   sep = "\t", header = T, na.strings = "") 
+Ani_rare <- plot_rare(data) + labs(subtitle = "A. niger")
+#### A terreus ####
+data <- read.table(here("Assets/pangenome_rarefaction_boxplot/Asp_te_num.txt"), 
+                   sep = "\t", header = T, na.strings = "") 
+Ate_rare <- plot_rare(data) + labs(subtitle = "A. terreus")
+
+
+p1 <- wrap_plots(Afumi_rare,  Afla_rare, Ani_rare, Ate_rare) + plot_annotation(tag_levels = "a")
+ggsave(filename = here("Results/PangenomeRare.pdf"), plot = p1, width = 9, height = 7, useDingbats = F)
+```
+
+
+
+## SNP
+### Afu
+```{r}
+path_Afu <- list.files(here("Assets/Asp/Aspergillus_fumigatus"), pattern = "*snps.txt", full.names = T)
+dat_Afu <- lapply(path_Afu[1:2], function(x){read.table(x, header = T, sep = "\t", quote = "", na.strings = "")})
+names(dat_Afu) <- c("clinical", "noclinical")
+snp_sum <- function(dat_chr, len_chr, win_size){
+  i = 1
+  dat0 = dat_chr %>% filter(Position < i + win_size) %>%
+    summarise(TotalSNP = sum(Ct)) %>% 
+    mutate(xmin = i, xmax = i + win_size)
+  datt = dat_chr %>% filter(Position >= i + win_size)
+  i = i + win_size
+  while (i < len_chr){
+    dat_ = datt %>% filter(Position < i + win_size) %>%
+      summarise(TotalSNP = sum(Ct)) %>% 
+      mutate(xmin = i, xmax = min(len_chr, i + win_size))
+    dat0 = rbind(dat0, dat_)
+    datt = datt %>% filter(Position >= i + win_size)
+    i = i + win_size
+  }
+  return(dat0)
+}
+
+snp_reorg <- function(dat, win_size = 100000){
+  dat_reorg <- dat %>% group_by(Chr, Ref, Position) %>% filter(n()==1) %>%
+    group_by(Ref, Position) %>% summarise(Ct = n()) %>% ungroup()
+  
+  max_pos <- max(dat_reorg$Position)
+  chr_len <- dat_reorg %>% group_by(Ref) %>% 
+    summarise(Len = max(Position)) %>% ungroup()
+  snp_res_lst <- parallel::mclapply(split(chr_len, chr_len$Ref), 
+                                    function(x){snp_sum(dat_reorg %>% 
+                                                          filter(Ref==x$Ref[1]), 
+                                                        x$Len[1],
+                                                        win_size)},
+                                    mc.cores = 4)
+  snp_res <- data.table::rbindlist(snp_res_lst, idcol = "Ref")
+  return(snp_res)
+
+}
+
+afu_snp_res <- lapply(dat_Afu[c(1,2)], function(x){snp_reorg(x, win_size = 500000)})
+afu_snp_res$clinical$TotalSNP = afu_snp_res$clinical$TotalSNP/63
+afu_snp_res$noclinical$TotalSNP = afu_snp_res$noclinical$TotalSNP/36
+
+afu_snp_final <- data.table::rbindlist(afu_snp_res, idcol = "Type")
+
+ggplot(afu_snp_final %>% filter(Type!="total")) +
+  geom_rect(aes(xmin = xmin, xmax = xmax, 
+                ymin = as.numeric(factor(Type))-0.5,
+                ymax = as.numeric(factor(Type))+0.5,
+                fill = TotalSNP), linewidth = 0.01) +
+  facet_wrap(~Ref, strip.position = "right", ncol = 1) +
+  scale_y_continuous(breaks = c(1, 2), labels = c("clinical", "noclincial"),expand = expansion(0.2)) +
+  scale_x_continuous(labels = scales::comma) +
+  scale_fill_stepsn(n.breaks = 7,
+                    colors = c('#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#e31a1c','#bd0026')) +
+  theme_bw(base_size = 10) + theme(aspect.ratio = 0.05, panel.grid = element_blank(),
+                                   axis.text = element_text(color = "black"),
+                                   strip.text.y.right =   element_text(size = 6, angle = 0, color = "black"),
+                                   panel.border = element_blank(),
+                                   axis.line = element_line(color = "black"),
+                                   strip.placement = "outside",
+                                   strip.background = element_blank()) +
+  labs(x = "Position on Chromosome (bp)")
+set_panel_size(file = "Results/SNP_500K_Afu.pdf", device = "pdf", width = unit(7, "in"), 
+               height = unit(0.35, "in"), bitmap = F)
+
+```
+### Ani Ate Afl
+```{r}
+path = list.files(here("Assets/Asp"), pattern = "*snps_sum.txt", full.names = T, recursive = T)
+for (pp in path){
+  dat = read.table(pp, header = F, sep = "\t", quote = "", na.strings = "")
+}
+
+plot_snp <- function(dat, species){
+  chr_rank <- dat %>% group_by(Ref) %>% summarise(max = max(xmax)) %>% ungroup() %>%
+    arrange(max)
+  dat$Ref <- factor(dat$Ref, levels = chr_rank$Ref)
+  p = ggplot(dat) +
+    geom_rect(aes(xmin = xmin, xmax = xmax, 
+                  ymin = as.numeric(Ref)-0.3,
+                  ymax = as.numeric(Ref)+0.3,
+                  fill = TotalSNP), linewidth = 0.01) +
+    scale_y_continuous(breaks = seq(8), labels = factor(chr_rank$Ref),
+                       expand = expansion(0.1)) +
+    scale_x_continuous(labels = scales::comma) +
+    scale_fill_stepsn(limits = c(0, 14000),
+      breaks = seq(2000,12000,by = 2000),
+                      colors = c('#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#e31a1c','#bd0026')) +
+    theme_bw(base_size = 10) + theme(aspect.ratio = 0.4, panel.grid = element_blank(),
+                                     axis.text = element_text(color = "black"),
+                                     panel.border = element_blank(),
+                                     axis.line = element_line(color = "black")) +
+    labs(x = "Position on Chromosome (bp)", subtitle = species)
+  return(p)
+}
+snp_reorg2 <- function(dat, win_size = 100000, species){
+  dat_reorg <- dat
+  colnames(dat_reorg) <- c("Ref", "Position", "Ct")
+  chr_len <- ref_chr %>% filter(Species==species)
+  snp_res_lst <- parallel::mclapply(
+    split(chr_len, chr_len$Chr), function(x){snp_sum(dat_reorg %>% 
+                                                       filter(Ref == x$Chr[1]), 
+                                                     x$end[1],
+                                                     win_size)},
+                                    mc.cores = 4)
+  snp_res <- data.table::rbindlist(snp_res_lst, idcol = "Ref")
+  return(snp_res)
+
+}
+dat_snp_res_afl <- snp_reorg2(dat$A.flavus, win_size = 5e5)
+dat_snp_res_afl$TotalSNP <- dat_snp_res_afl$TotalSNP/164
+p1 = plot_snp(dat_snp_res_afl, "A.flavus")
+
+dat_snp_res_ani <- snp_reorg2(dat %>% select(V2, V3, V1), win_size = 5e5, "Ani")
+dat_snp_res_ani$TotalSNP <- dat_snp_res_ani$TotalSNP/101
+p2 = plot_snp(dat_snp_res_ani, "A.niger")
+
+dat_snp_res_ate <- snp_reorg2(dat %>% select(V2, V3, V1), win_size = 5e5, "Ate")
+dat_snp_res_ate$TotalSNP <- dat_snp_res_ate$TotalSNP/12
+p3 = plot_snp(dat_snp_res_ate, "A.terreus")
+
+p_all = p1 / p2 / p3  + plot_annotation(tag_levels = "a") + plot_layout(guides = "collect")
+p_all
+ggsave(filename =  "Results/SNP_500K_AFlNiTe.pdf", plot = p_all,  
+               device = "pdf", width = unit(9, "in"), 
+               height = unit(7, "in"))
+```
+
+
+
+## SV
+```{r}
+path = list.files(here("Data"), pattern = "*sv_all.txt", full.names = T)
+dat_sv <- lapply(path, function(x){
+  read.table(x, header = F, sep = "\t") %>% 
+    separate(V1, c("Strain", "Ref"), sep = " ") %>%
+    mutate(Strain = gsub("Aspergillus_\\w+__","", Strain)) %>%
+    rename(Contig = V2, RefStart = V3, RefEnd = V4, Type = V5)})
+names(dat_sv) <- basename(path) %>% gsub("_sv_all.txt", "", .)
+
+```
+```{r}
+clinical <- strain_all %>% filter(Node %in% dat_sv$Afu$Strain, Source=="clinical") %>% pull(Node)
+noclinical <- strain_all%>% filter(Node %in% dat_sv$Afu$Strain, Source!="clinical") %>% pull(Node)
+Afu_cli <- dat_sv$Afu %>% filter(Strain %in% clinical)
+Afu_nocli <- dat_sv$Afu %>% filter(Strain %in% noclinical)
+```
+
+```{r}
+sv_sum <- function(dat_tmp, Chr, len, win_size = 3000, sp){
+  i = 1
+  dat0 <- data.frame(Type = NULL, Ct = NULL, Chr = NULL, WinSt = NULL, WinEnd = NULL)
+  datt <- dat_tmp %>% filter(Ref==Chr)
+  while (i < len) {
+    dat_ <- datt %>% filter(RefStart < i + win_size)
+    if (nrow(dat_)>0){
+      dat0 <- rbind(dat0, 
+                    dat_ %>% group_by(Type) %>% summarise(Ct = n()) %>% 
+                      mutate(Chr = Chr, WinSt = i, WinEnd =  min(i + win_size, len)))
+    }
+    datt <- datt %>% filter(RefStart >= i + win_size)
+    i = i + win_size
+  }
+  dat_out <- dat0 %>% mutate(Species = sp)
+  return(dat_out)
+}
+```
+
+```{r}
+sv_sum_lst2 <- split(ref_chr, list(ref_chr$Species, ref_chr$Chr), drop = T) %>%
+  parallel::mclapply(., function(x){sv_sum(dat_sv[[x$Species[1]]], x$Chr[1], 
+                                           x$end[1], win_size = 100000, x$Species[1])}, 
+                     mc.cores = 4)
+sv_sum_tbl <- data.table::rbindlist(sv_sum_lst2) %>% group_by(Species, Chr) %>% 
+  complete(Type, nesting(WinSt, WinEnd), fill = list(Ct = 0)) %>% ungroup() %>%
+  mutate(Ct = case_when(Species=="Afl" ~ Ct/164,
+                        Species=="Ani" ~ Ct/101,
+                        Species=="Ate" ~ Ct/12))
+chr_rank <- ref_chr %>% arrange(Species, desc(end)) %>% pull(Chr)
+sv_sum_tbl$Chr <- factor(sv_sum_tbl$Chr, levels = chr_rank)
+
+plot_sv = function(dat_plot, ss){
+  q3_sv = quantile(dat_plot$Ct)[4]
+  dat_plot_app <- dat_plot %>% filter(Ct > q3_sv) %>% 
+    mutate(xpos = WinSt+100000, xneg = WinSt-100000)
+  dat_plot_app2 <- left_join(dat_plot_app, dat_plot %>% 
+                               select(Chr, WinSt, Ct), 
+                             by = c("Chr" = "Chr", "xpos" = "WinSt"), 
+                             suffix = c("", ".pos")) %>% 
+    left_join(., dat_plot %>% select(Chr, WinSt, Ct), by = c("Chr" = "Chr", "xneg" = "WinSt"), suffix = c("", ".neg")) %>%
+    mutate(Ct.neg = ifelse(xneg>0 & is.na(Ct.neg), 0, Ct.neg))
+  dat_plot_app3 <- dat_plot_app2 %>% 
+    mutate(x_2 = (xpos - WinSt)/(Ct.pos - Ct) * (q3_sv - Ct) + WinSt,
+           x_3 = (xneg - WinSt)/(Ct.neg - Ct) * (q3_sv - Ct) + WinSt,
+           y_2 = q3_sv, y_3 = q3_sv) %>%
+    rename(x_1 = WinSt, y_1 = Ct) %>% 
+    pivot_longer(cols = c(x_1, x_2, x_3, y_1, y_2, y_3), 
+                 names_to = c(".value", "group"), names_sep = "_") %>% filter(!is.na(x))
+  p = ggplot(dat_plot, aes(x = WinSt, y = Ct)) +
+    
+    geom_braid(data = dat_plot_app3, aes(x = x, ymin = q3_sv, 
+                                         ymax = y, fill = y>q3_sv), 
+              inherit.aes = F, show.legend = F) +
+    geom_line(aes(group = 1), color = "darkgreen", linewidth = 0.8) +
+    geom_text(aes(label = Chr_lab), x = Inf, y = Inf, hjust = 1, vjust = 2.5,
+              color = "black", show.legend = F, size = 7/.pt) +
+    facet_wrap(~ Chr,  ncol = 1) +
+    scale_x_continuous(labels = scales::comma ) +
+    theme_bw(base_size = 10) + theme(aspect.ratio = 0.06, panel.grid = element_blank(),
+                                     axis.text = element_text(color = "black"),
+                                     #panel.border = element_blank(),
+                                     panel.grid.major.y = element_line(linewidth = 0.1, color = "grey"),
+                                     axis.line = element_line(color = "black"),
+                                     strip.background = element_blank(),
+                                     strip.text.x = element_blank()) +
+    labs(x = "Position in Chromosome (bp)", y = "SV counts", subtitle = ss) +
+    scale_fill_manual(values = c("white", "pink"))
+  p
+  ggsave(plot = p, filename = here(paste0("Results/SV_", ss, ".pdf")), width = 7, useDingbats = F)
+  return(p)
+}
+for (ss in c("Afl", "Ani", "Ate")){
+  dat_plot <- sv_sum_tbl %>% filter(Species==ss) %>% group_by(Chr, WinSt, WinEnd) %>%
+    summarise(Ct = sum(Ct)) %>% group_by(Chr) %>%
+    mutate(rowind = cur_group_rows(), 
+           Chr_lab = ifelse(rowind==min(rowind), as.character(Chr), NA), 
+           rowind = NULL) %>% ungroup()
+  plot_sv(dat_plot, ss)
+  
+}
+
+```
+
+```{r}
+
+sv_afu_cli <- ref_chr %>% filter(Species == "Afu") %>% split(., .$Chr, drop = T) %>%
+  parallel::mclapply(., function(x){sv_sum(Afu_cli, x$Chr[1], x$end[1], 
+                                           win_size = 100000, x$Species[1])}) %>%
+  data.table::rbindlist()
+sv_afu_nocli <- ref_chr %>% filter(Species == "Afu") %>% split(., .$Chr, drop = T) %>%
+  parallel::mclapply(., function(x){sv_sum(Afu_nocli, x$Chr[1], x$end[1], 
+                                           win_size = 100000, x$Species[1])}) %>%
+  data.table::rbindlist()
+
+sv_afu_cli_tbl <- sv_afu_cli %>% group_by(Chr) %>% 
+  complete(Type, nesting(WinSt, WinEnd), fill = list(Ct = 0)) %>% ungroup() %>%
+  mutate(Ct = Ct/63)
+
+sv_afu_nocli_tbl <- sv_afu_nocli %>% group_by(Chr) %>% 
+  complete(Type, nesting(WinSt, WinEnd), fill = list(Ct = 0)) %>% ungroup() %>%
+  mutate(Ct = Ct/36)
+
+dat_cli <- sv_afu_cli_tbl %>% group_by(Chr, WinSt, WinEnd) %>%
+  summarise(Ct = sum(Ct)) %>% group_by(Chr) %>%
+  mutate(rowind = cur_group_rows(), 
+         Chr_lab = ifelse(rowind==min(rowind), as.character(Chr), NA), 
+         rowind = NULL, Type = "Clinical") %>% ungroup()
+
+dat_nocli <- sv_afu_nocli_tbl %>% group_by(Chr, WinSt, WinEnd) %>%
+  summarise(Ct = sum(Ct)) %>% group_by(Chr) %>%
+  mutate(rowind = cur_group_rows(), 
+         Chr_lab = ifelse(rowind==min(rowind), as.character(Chr), NA), 
+         rowind = NULL,  Type = "NonClinical") %>% ungroup()
+
+dat_afu <- rbind(dat_cli, dat_nocli)
+
+dat_afu_lines <- dat_afu %>% group_by(Chr) %>% 
+  summarise(q3_sv = as.numeric(quantile(Ct)[4])) %>% ungroup()
+  
+  
+ggplot(dat_afu, aes(x = WinSt, y = Ct)) +
+  geom_hline(data = dat_afu_lines, aes(yintercept = q3_sv), linewidth = 0.5, linetype = "dashed") +
+  geom_line(aes(group = Type, color = Type), linewidth = 0.8) +
+  geom_text(aes(label = Chr_lab), x = Inf, y = Inf, hjust = 1, vjust = 2.5,
+            color = "black", show.legend = F, size = 7/.pt) +
+  facet_wrap(~ Chr,  ncol = 1) +
+  scale_x_continuous(labels = scales::comma ) +
+  theme_bw(base_size = 10) + theme(aspect.ratio = 0.06, panel.grid = element_blank(),
+                                   axis.text = element_text(color = "black"),
+                                   #panel.border = element_blank(),
+                                   panel.grid.major.y = element_line(linewidth = 0.1, color = "grey"),
+                                   axis.line = element_line(color = "black", linewidth = 0.5),
+                                   strip.background = element_blank(),
+                                   strip.text.x = element_blank()) +
+  labs(x = "Position in Chromosome (bp)", y = "SV counts") +
+  scale_fill_manual(values = c("white", "pink"))
+ggsave(here("Results/SV_afu_sameplot.pdf"), width = 7, useDingbats = F)
+
+sv_afu_cli_tbl %>% group_by(Chr, WinSt, WinEnd) %>%
+  summarise(Ct = sum(Ct)) %>% ungroup() %>%
+  full_join(., sv_afu_nocli_tbl %>% group_by(Chr, WinSt, WinEnd) %>%
+  summarise(Ct = sum(Ct)) %>% ungroup(), by = c("Chr", "WinSt", "WinEnd"), suffix = c(".cli", ".nocli")) %>%
+  mutate(Diff = Ct.cli - Ct.nocli) %>%
+  group_by(Chr) %>% summarise(Sum = sum(Diff, na.rm = T))
+
+```
+
+## Aspergillus pangenome
+```{r}
+library(ggtree)
+library(ggtreeExtra)
+library(treeio)
+library(ggnewscale)
+```
+
+```{r}
+path = "../Orthofinder_A260"
+tree <- read.tree(here(path, "SpeciesTree_rooted.txt"))
+tree$tip.label <- gsub("\\.proteins$", "", tree$tip.label)
+tree$tip.label <- gsub("_\\w\\w_flye", "", tree$tip.label)
+
+strain_all <- readRDS(here("Data/StrainAllMetadata.rds"))
+strain_ortho <- readLines(here(path, "PublicStrainList.txt")) %>%
+  str_split(pattern = "\t", n = 2, simplify = T) %>% as.data.frame()
+colnames(strain_ortho) <- c("tip.label", "accession")
+proj_strain <- strain_all %>% filter(DataSource=="CurrentProject") %>%
+  select(accession = Node) %>% mutate(StrainID = gsub("_\\w+$", "", accession))
+strain_ortho <- strain_ortho %>% 
+  select(accession, StrainID = tip.label) %>%
+  rbind(proj_strain)
+strain_ortho$accession[strain_ortho$accession==""] <-
+  strain_ortho$StrainID[strain_ortho$accession==""] %>% gsub("^A.+__", "", .)
+strain_ortho_mt <- left_join(strain_ortho, strain_all, by = c("accession" = "Node"))  
+strain_ortho_fil <- strain_ortho_mt %>% 
+  filter(GeoLoc!="unknown", Source !="unknown", Continent!="unknown", !grepl(" sp\\.", organism_name))
+
+strain_mt_final <- strain_ortho_fil %>% filter(StrainID %in% tree$tip.label)
+
+to_drop = tree$tip.label[!tree$tip.label %in% strain_mt_final$StrainID]
+
+tree_fil <- drop.tip(tree, to_drop)
+```
+
+```{r}
+source_color = c("#03396c", "#666666", "#1f930f","#e41a1c")
+names(source_color) = c("both", "unknown", "env", "clinical")
+source2_color = c('#6c9ab4','#7bd3f7','#a65628', '#fb8072', '#bbb3e1')
+names(source2_color) = c("Respiratory tract", "Ear canal", "Abdominal cavity", "Central", "Peripheral blood")
+source2_shape = c(11, 25, 4, 26, 29)
+names(source2_shape)= c("Respiratory tract", "Ear canal", "Abdominal cavity", "Central", "Peripheral blood")
+continent_color = c("#525252",'#8dd3c7','#ffffb3','#bebada','#fb8072','#80b1d3','#fdb462','#b3de69')
+names(continent_color) <- c("unknown", "NorthAmerica", "Europe", "Asia", "LatinAmerica", "Oceania", "Africa", "China")
+
+df_tree <- strain_mt_final %>%
+  mutate(Node = StrainID, GeoLoc2 = ifelse(GeoLoc=="China", "China", Continent),
+         Source3 = case_when(Source=="clinical" ~ "clinical",
+                             Source=="bodysite" ~ "clinical",
+                             T ~ "env")) %>%
+  select(Node, everything())
+
+p <- ggtree(tree_fil, size = 0.6) %<+% df_tree
+
+assign_metadata_internal <- function(tree_data, metadata_col){
+  cc = metadata_col
+  td = tree_data
+  node_id_left = td$node[is.na(td[[cc]])]
+
+  get_node_col <- function(node_id, td, cc){
+    return(td[which(td$node==node_id), ][[cc]])
+  }
+  node_id = node_id_left[1]
+  while (length(node_id_left)>0){
+    child_ids = td[which(td$parent == node_id), ]$node
+    child_ids = child_ids[child_ids!=node_id]
+    child_labs= sapply(child_ids, function(x){
+      label_ = get_node_col(x, td, cc)})
+    names(child_labs) = child_ids
+    if (!any(is.na(child_labs))){
+      possible_labs = unique(child_labs)
+      if (length(possible_labs)==1){td[[cc]][td$node==node_id] = possible_labs}
+      else {td[[cc]][td$node==node_id] = "both"}
+      node_id_left = node_id_left[node_id_left != node_id]
+      node_id = node_id_left[1]
+      next
+    } else {
+      node_id = names(child_labs[is.na(child_labs)])[1]
+      next
+    }
+  }
+  return(td)
+}
+p$data <- assign_metadata_internal(p$data, "Source3")
+
+p1 <- p + theme_tree2() +
+  aes(color = Source3)  +
+  scale_color_manual(values = source_color, name = "Strain Origin") +
+  geom_tippoint(aes(color = Source3), size = 1) +
+  geom_hilight(p$data %>% filter(isTip) %>% select(node, GeoLoc3 = GeoLoc2),
+               aes(node = node, fill = GeoLoc3), extend = 0.03, to.bottom = T,
+               type = "rect", alpha = 0.8) +
+  scale_fill_manual(values = continent_color, name = "Geographic Location")
+
+p1 + new_scale_color() +
+  geom_tiplab(aes(label = Species, color = DataSource), align = T, linesize = 0.01,
+              size = 8/.pt, nudge_x = 0.06, linetype = 73) +
+  scale_color_manual(values = c("red", "deepskyblue4"), "Genome Source") +
+  new_scale_fill() +
+  geom_fruit(geom = geom_star, 
+             mapping = aes(x = 1, y = Node, starshape = Source2, fill = Source2), 
+             size = 2, pwidth = 0.1) +
+  scale_starshape_manual(values = source2_shape, name = "Isolation Source") +
+  scale_fill_manual(values = source2_color, name = "Isolation Source") +
+  scale_x_continuous(breaks = seq(0, 0.4, 0.05), limits = c(0, 0.55))
+
+ggsave(here("Results/A260_sp_tree.pdf"), width = 7, height = 11, useDingbats = F)
+```
+
+## All Aspergillus
+### Comparative genomics
+```{r}
+fix_N0_tsv <- function(path_to_N0){
+  ## This function is to process the orthofinder output N0.tsv for Fungi project
+  ##  things is fixed include: A. .protein in the end, B. _Fu_flye in the name of strain,
+  ##  C. Aspergillus et al. species name before GCAxxxx, D. The starting X in the name of strain
+  ## Output:
+  ##  gene_tbl, in its original format, 
+  ##    columns are HOG, OG, Gene.Tree.Parent.Clade + Strains
+  ##    rows are the HOG and corresponding gene name (funannotate predicted gene name)
+  gene_tbl <- read.table(path_to_N0, sep = "\t", header = T, na.strings = "")
+  colnames(gene_tbl) <- 
+    gsub(".proteins$|_\\w+_flye|^Aspergillus_.+__|^X", "", colnames(gene_tbl))
+  return(gene_tbl)
+}
+
+convert_N0_to_og <- function(fixed_N0){
+  ## 
+  
+  og_tbl <- fixed_N0 %>% 
+    mutate(across(-c(1:3), ~str_count(string = .x, pattern = ",") + 1)) %>%
+    select(-OG, -Gene.Tree.Parent.Clade) %>%
+    column_to_rownames(var = "HOG") %>% t() %>% as.data.frame()
+  return(og_tbl)
+}
+
+get_stats_pan <- function(og_tbl){
+  # This function is to get summarized pangenome stats for a cleaned ortholog table
+  #
+  # Arguments:
+  #   og_tbl_fil, this is the processed og_tbl, the columns are the HOG id, the rows
+  ##      are the strain ID, the cells are gene copy number
+  nstrains <- nrow(og_tbl)  # number of strains in the og table
+  softcore = 0.95
+  shell = c(0.1, 0.95)
+  cloud = 0.1
+  og_ct <- sapply(og_tbl, function(x){length(x[!is.na(x)])})   # a named character vector, prevalence of each HOG in nstrains
+  og_pan <- og_ct[og_ct>0] %>% names() # HOG names in pangenome
+  og_core <- og_ct[og_ct==nstrains] %>% names() #HOG names as core genes aka in all species
+  og_softcore <- og_ct[og_ct > softcore * nstrains] %>% names() #HOG names as softcore
+  og_shell <- og_ct[og_ct> shell[1]*nstrains & og_ct<=shell[2]*nstrains] %>% names() # shell
+  og_cloud <- og_ct[og_ct>0 & og_ct <= cloud * nstrains] %>% names() # cloud
+  og_ss <- og_ct[og_ct==1]%>% names() #species-specific og, only in 1 species
+  cat(paste("Pan-gene: In at least 1 strains;
+              Core genes: At least 1 copy in all strains;
+              Softcore: At least 1 copy in at least", softcore, "of strains;
+              Shell: At least 1 copy in ", shell[1], "to", shell[2], "of Strians;
+              Cloud: At least 1 copy in <=", cloud, "of strains;
+              Strain specific: At least 1 copy in only 1 strain"))
+  out <- list(pan = og_pan, core = og_core, softcore = og_softcore, shell = og_shell,
+              cloud = og_cloud, ss = og_ss)
+  return(out)
+}
+```
+
+```{r}
+path = "../Orthofinder_All"
+# it is important to add the argument na.strings = "" so that empty space is directly imported as NA
+
+
+N0 <- fix_N0_tsv(here(path, "N0.tsv"))
+og_tbl <- N0 %>% 
+    mutate(across(-c(1:3), ~str_count(string = .x, pattern = ",") + 1)) %>%
+    select(-OG, -Gene.Tree.Parent.Clade) %>%
+    column_to_rownames(var = "HOG") %>% t() %>% as.data.frame()
+pan_stats <- get_stats_pan(og_tbl)
+```
+
+```{r}
+path = "../Orthofinder_All"
+tree <- read.tree(here(path, "SpeciesTree_rooted.txt"))
+tree$tip.label <- gsub("\\.proteins$", "", tree$tip.label)
+tree$tip.label <- gsub("_\\w\\w_flye", "", tree$tip.label)
+tree$tip.label <- gsub("^Asper.+__", "", tree$tip.label)
+
+strain_all <- readRDS(here("Data/StrainAllMetadata.rds"))
+strain_fil <- strain_all %>% 
+  filter(GeoLoc!="unknown", Source !="unknown", Continent!="unknown",
+         !grepl(" sp\\.", organism_name), Node %in% tree$tip.label) %>%
+  mutate(assembly_level = ifelse(DataSource=="CurrentProject", "Complete Genome", 
+                                 assembly_level),
+         assembly_level = factor(assembly_level,
+                                 levels = c("Contig", "Scaffold", "Chromosome", "Complete Genome")), Species = gsub(" ", "", Species))
+
+strain_fil1 <- strain_fil %>% group_by(Species) %>% 
+  filter(any(DataSource=="CurrentProject")) %>%
+  mutate(Flag = 1,
+         Flag = case_when(Species=="A.flavus" & assembly_level != "Complete Genome" ~ 0,
+                          Species=="A.fumigatus" & assembly_level %in% c("Contig", "Scaffold") ~ 0,
+                          Species=="A.lentulus" & DataSource=="Public" ~ 2,
+                          Species=="A.niger" & assembly_level %in% c("Contig", "Scaffold") ~ 0,
+                          Species=="A.ochraceus" & assembly_level == "Contig" ~ 0,
+                          Species=="A.sydowii" & assembly_level == "Contig" ~ 0,
+                          Species=="A.terreus" & assembly_level == "Contig" ~ 0,
+                          Species=="A.terreus" & DataSource=="Public" ~ 2,
+                          Species=="A.tubingensis" & assembly_level == "Contig" ~ 0,
+                          Species=="A.tubingensis" & DataSource=="Public" ~ 2,
+                          T ~ Flag)) %>%
+  filter(Flag != 0) %>%
+  group_by(Species, Flag) %>% mutate(Flag2 = ifelse(Flag==1, 1, runif(n()))) %>%
+  slice_max(Flag2, n = 3) %>% ungroup() %>% mutate(Flag=NULL, Flag2=NULL)
+
+strain_fil2 <- strain_fil %>% group_by(Species) %>% filter(!any(DataSource=="CurrentProject")) %>%
+  arrange(Species, desc(assembly_level)) %>%
+  slice_head(n = 1) %>% ungroup()
+
+strain_final <- rbind(strain_fil1, strain_fil2)
+
+to_drop = tree$tip.label[!tree$tip.label %in% strain_final$Node]
+tree_fil <- drop.tip(tree, to_drop)
+
+```
+
+
+```{r}
+source_color = c("#03396c", "#666666", "#1f930f","#e41a1c")
+names(source_color) = c("both", "unknown", "env", "clinical")
+source2_color = c('#6c9ab4','#7bd3f7','#a65628', '#fb8072', '#bbb3e1')
+names(source2_color) = c("Respiratory tract", "Ear canal", "Abdominal cavity", "Central", "Peripheral blood")
+source2_shape = c(11, 25, 4, 26, 29)
+names(source2_shape)= c("Respiratory tract", "Ear canal", "Abdominal cavity", "Central", "Peripheral blood")
+continent_color = c("#525252",'#8dd3c7','#ffffb3','#bebada','#fb8072','#80b1d3','#fdb462','#b3de69')
+names(continent_color) <- c("unknown", "NorthAmerica", "Europe", "Asia", "LatinAmerica", "Oceania", "Africa", "China")
+
+df_tree <- strain_final %>%
+  mutate(GeoLoc2 = ifelse(GeoLoc=="China", "China", Continent),
+         Source3 = case_when(Source=="clinical" ~ "clinical",
+                             Source=="bodysite" ~ "clinical",
+                             T ~ "env")) %>%
+  select(Node, everything())
+
+
+p <- ggtree(tree_fil,  size = 0.6) %<+% df_tree
+
+p$data <- assign_metadata_internal(p$data, "Source3")
+
+p1 <- p + theme_tree2() +
+  aes(color = Source3)  +
+  scale_color_manual(values = source_color, name = "Strain Origin") +
+  geom_tippoint(aes(color = Source3), size = 1) +
+  geom_hilight(p$data %>% filter(isTip) %>% select(node, GeoLoc3 = GeoLoc2),
+               aes(node = node, fill = GeoLoc3), extend = 0.03, to.bottom = T,
+               type = "rect", alpha = 0.8) +
+  scale_fill_manual(values = continent_color, name = "Geographic Location")
+p1
+p1 + new_scale_color() +
+  geom_tiplab(aes(label = Species, color = DataSource), align = T, linesize = 0.01,
+              size = 8/.pt, nudge_x = 0.05, linetype = 73) +
+  scale_color_manual(values = c("red", "deepskyblue4"), "Genome Source") +
+  new_scale_fill() +
+  geom_fruit(geom = geom_star, 
+             mapping = aes(x = 1, y = Node, starshape = Source2, fill = Source2), 
+             size = 2, pwidth = 0.05, offset = 0) +
+  scale_starshape_manual(values = source2_shape, name = "Isolation Source") +
+  scale_fill_manual(values = source2_color, name = "Isolation Source") +
+  scale_x_continuous(breaks = seq(0, 0.7, 0.1), limits = c(0, 0.9))
+
+ggsave(here("Results/A_all_sp_tree.pdf"), width = 7, height = 11, useDingbats = F)
+```
+```{r}
+strain_all %>% filter(DataSource=="Public") %>% group_by(Species, assembly_level) %>% summarise(N = n()) %>% pivot_wider(id_cols = Species, names_from = assembly_level, values_from = N) %>%
+  arrange(desc(Scaffold)) %>% View
+
+strain_all %>% distinct(Species) %>% filter(grepl("A.sp.", Species))
+```
