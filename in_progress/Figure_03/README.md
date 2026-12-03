@@ -17,13 +17,18 @@ from outputs regenerated using the staged scripts.
 
 ## Provenance and checks
 
+- A now uses the verified contig-level Table S4 values for contig N50 and total
+  contig count. All four metric panels were rerun; gene-count sample sizes are
+  NCBI 10 and study 12 because two reference counts are unavailable.
 - A, C and D were originally rendered together by
   `shared_code/source_reformat_figure2_panels_20260914.R`. That file is kept
   for provenance only; use the panel-specific renderers in each panel folder.
-- B uses the 12 matched study/reference pairs selected from the V9
-  synteny-plot set. Its staged alignment tables and per-isolate renderings are
-  in `Panel_B/`; the archived 4 × 3 composite is retained as the manuscript
-  source output. A portable composition script is also provided.
+- B uses the 12 matched study/reference pairs shown in the current main panel.
+  The current publication-style composition is reproducible from the packaged
+  V7 individual vector panels and curated manifests in `Panel_B/`; it changes
+  presentation and supplement selection, not the underlying alignments. The
+  earlier alignment-table renderer and archived composite are retained for
+  provenance and comparison.
 - Plot-level input tables are included. Large raw assemblies and full public
   GFF annotations are not duplicated; accession and source details are
   documented in the panel input tables/READMEs.

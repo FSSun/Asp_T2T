@@ -19,12 +19,49 @@ sample/reference pairs, not historical figure numbers, define this panel.
 11. 19AA0847_Ni / GCA_003344945.1 (*A. welwitschiae*)
 12. 19AA0888_Tu / GCA_013340325.1 (*A. tubingensis*)
 
-**Inputs and code:** the manifest, per-pair synteny-block tables, contig
-length tables, and the per-isolate renderer are included here. The original
-comparison workflow and matching editable V9 plots are documented in
-`output/figure2c_26strain_synteny_20260812_v9_editable/` in the analysis
-workspace; the archived manuscript composite is copied to this panel's
-`output/` folder.
+**Current publication-style outputs:** `output/publication_restyle/` contains
+the 12-species main panel (150 × 117 mm) and a 14-isolate supplementary panel
+(150 × 156 mm), each as vector PDF, editable SVG, and PNG preview. The main
+panel uses the 12 pairs listed above. The supplementary panel retains the
+previous 11-isolate set and adds 19AA0382_Fu, 17Z32715_Fe, and 19AA0419_Fl.
+
+**Reproduction:** this style-only pipeline starts from the 26 packaged V7
+individual vector circos PDFs, the curated main/supplement manifests, and the
+displayed-contig counts in `input_data/publication_restyle/`. It reuses the
+existing alignments and contig layout; no genome alignment is rerun. It
+increases ribbon opacity, strengthens existing colors, alternates outer-band
+lightness, adds dark contig outlines, and composes editable text labels. The
+figure data and ordering are recorded in the two manifests.
+
+Run from this panel directory with Python 3.10+ and the versions listed in
+`code/publication_restyle/requirements.txt`:
+
+```sh
+python3 code/publication_restyle/restyle_figure3B_synteny.py
+```
+
+The earlier analysis-oriented renderer and composition workflow remain below
+for provenance and comparison. They are not required to reproduce the current
+publication-style outputs.
+
+**Code/input comparison:** the older panel pipeline regenerated the 12 pairs
+from staged synteny-block tables and then assembled them. The current restyle
+pipeline instead starts from the final V7 individual vector PDFs to preserve
+their validated orientation/layout exactly; only panel selection, labels,
+styling, and the supplementary-panel membership changed. All 26 study/reference
+pairs are packaged for reproducibility. The three taxonomic labels in this
+panel are *A. aculeatinus*, *A. welwitschiae*, and *A. creber*; the isolate ID
+`19Z08204_Ve` is retained as its sample identifier while its species label is
+*A. creber*.
+
+**Archived manuscript panel:** `output/Figure3B_synteny_12species_150x117mm.pdf`
+and `.svg` are retained as historical source outputs, separate from the
+publication-restyled versions.
+
+The supplementary PDF in this package was regenerated from the code and
+inputs. A later Illustrator-resaved PDF in the analysis workspace had a page
+size inconsistent with the specified 150 × 156 mm canvas, so it was not used
+as the reproducible output.
 
 **Archived manuscript panel:** `output/Figure3B_synteny_12species_150x117mm.pdf`
 and `.svg` are the 12-panel vector composite used as the source figure.
@@ -41,7 +78,7 @@ Rscript code/plot_figure3B_12_species.R \
 python3 code/assemble_figure3B_12_species.py
 ```
 
-The renderer writes individual circles; the assembly script writes a
+The legacy renderer writes individual circles; the assembly script writes a
 reconstructed, editable SVG in `output/reproduced/` and a PDF when CairoSVG is
 available. The archived manuscript composite is preserved separately for
 comparison. Tested R packages are circlize 0.4.17, viridisLite 0.4.3 and
