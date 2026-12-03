@@ -1,0 +1,10 @@
+Figure5A_label	protein_ID	evidence
+arp2(ortholog)	Afu1g13330-T-p1	Shared arp2 label resolved by ortholog ATPase description and matching 26-isolate profile
+cdr1B	Afu1g14330-T-p1	Reference label abcC with drug efflux description and uniquely matching 26-isolate profile among unresolved proteins
+pkac1	Afu2g12200-T-p1	Reference label pkaC with catalytic subunit description and uniquely matching 26-isolate profile among unresolved proteins
+arp2	Afu2g17560-T-p1	Melanin reductase arp2 and uniquely matching 26-isolate profile among unresolved proteins
+catA;calA	Afu3g09690-T-p1	Laminin binding description and uniquely matching 26-isolate profile among unresolved proteins
+steC/ste11	Afu5g06420-T-p1	Reference label steC and matching profile
+catA	Afu6g03890-T-p1	Spore catalase CatA separated from the laminin binding entry and matching profile
+atrF	Afu6g04360-T-p1	Reference duplicates label as atrF;atrF and matching profile
+fks1;fks1	Afu6g12400-T-p1	Legacy duplicates label fks1 and matching profile

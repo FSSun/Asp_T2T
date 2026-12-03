@@ -15,7 +15,7 @@ The repository is being assembled panel by panel. It is therefore a **partial re
 | Figure 4 | A | Overall classification outcomes using the RefSeq-only and RefSeq+T2T26 databases | Rerun from the 137-genome cohort tables |
 | Figure 4 | B–C | Species-level precision/recall/F1 and per-genome correct-species assignment | Rerun/reconstructed from audited 137-genome summary tables |
 | Figure 4 | D–G | Read-assignment transitions for *A. fumigatus*, *A. lentulus*, *A. ochraceus* and *A. niger* | Rerun from the 137-genome transition and prediction tables |
-| Figure 5 | A–G | Virulence-associated copy-number profiles, Starship classification/cargo, homolog density and growth phenotypes | Current composite and per-panel vector crops staged; A and G reruns tested; B and D–F are source candidates; exact C code/data are missing |
+| Figure 5 | A–G | Virulence-associated protein profiles, Starship classification/cargo, homolog density and growth phenotypes | Panel A updated to a 364-protein DIAMOND hit-count matrix with hit-audit reconstruction; G rerun tested; B and D–F are source candidates; exact C code/data are missing |
 | Supplementary Figure S6 | A–B | Independent isolate-read validation using 66 public sequencing runs from 65 BioSamples | Rerun from summarized run/BioSample tables; raw reads are not included |
 | Figure 3 | B | Twelve study-assembly/reference synteny comparisons | In progress: individual circles are available; final 4×3 assembly and final source checks remain |
 
